@@ -1,0 +1,25 @@
+{
+  "phase3_configuration_sha256": "49adbee4a07853a30313e13cea083863e2014abf30c22299c1ca377eac9e82d3",
+  "selections": {
+    "fixed": {
+      "config_id": "fixed_100",
+      "J": 0.49557791792920164,
+      "mean_share": 1.0,
+      "grid_edge": true
+    },
+    "decay": {
+      "config_id": "decay_linear_a50_T06",
+      "J": 0.4930254202368546,
+      "mean_share": 0.20769230769230773,
+      "grid_edge": true
+    },
+    "adaptive": {
+      "config_id": "adaptive_EWMA_tau35_k2p0",
+      "J": 0.4949631545155425,
+      "mean_share": 0.28016171194738954,
+      "grid_edge": false
+    }
+  },
+  "tie_tolerance": 1e-12,
+  "selection_sha256": "66d52f9ce2929df31873805b72b381d182191b267bf3435ead1d19396e7078ac"
+}

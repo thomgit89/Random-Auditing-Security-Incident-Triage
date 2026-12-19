@@ -1,0 +1,52 @@
+{
+  "seeds": [
+    11,
+    23,
+    47
+  ],
+  "delays": [
+    0,
+    1,
+    3
+  ],
+  "budget_grid": [
+    0.04,
+    0.08,
+    0.12
+  ],
+  "audit_grid": [
+    0.0,
+    0.2,
+    0.4
+  ],
+  "splits": {
+    "reference": [
+      "2024-06-03",
+      "2024-06-04",
+      "2024-06-17"
+    ],
+    "later_A": [
+      "2024-06-04",
+      "2024-06-05",
+      "2024-06-17"
+    ],
+    "later_B": [
+      "2024-06-05",
+      "2024-06-06",
+      "2024-06-17"
+    ]
+  },
+  "models": [
+    "SGD_original",
+    "SGD_regularized",
+    "LogisticRegression",
+    "MultinomialNB"
+  ],
+  "scope": "EXPLORATORY_POST_HOC_ROBUSTNESS_NOT_CONFIRMATORY",
+  "audit_delay": 1,
+  "classifier_diagnostic_selection": "development_only_ap_and_auc; do not cherry-pick test outcomes",
+  "source_incident_sha256": "6670d9da9d2722296717e6cebc23b1cbd81fc5a58d909cc54296fbfbdfc0469d",
+  "data_source_sha256": "3d6c286e1353236b3457a011a20cb9a8cec26a589ab685dab31dad261d47b8c3",
+  "dataset_hash_modulo": 12,
+  "gpu_used": false
+}

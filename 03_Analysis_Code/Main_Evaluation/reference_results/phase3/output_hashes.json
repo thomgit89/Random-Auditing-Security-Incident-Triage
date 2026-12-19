@@ -1,0 +1,9 @@
+{
+  "sha256": {
+    "dev_policy_daily.csv": "c1284d2ba22d0ea898862e5306ecf8675e8f5d49b856ecde8e40232adc6cb14b",
+    "config_summary.csv": "2a0f05e1349f738ff43f74cc9d3e5711e71110296e37d420bcb737f6bf0dbe94",
+    "integrity.json": "774a4f490e34127391fb18cbb07992937724e6ab5f6a6a52add03cac567e708b",
+    "PHASE3_REPORT.md": "342a4402bdea890572b11cf019647712c01d1c58eb61d26f0d4a3bbd6d044394",
+    "selected_policies.json": "c3fcd12bb2c3d112987c33cfde79e7e99b3e46c5fee56bdfc68d5b4f9798a4c9"
+  }
+}

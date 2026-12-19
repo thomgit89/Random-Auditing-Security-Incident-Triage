@@ -1,0 +1,10 @@
+{
+  "by_arm": {
+    "fixed-priority": 3300,
+    "fixed_000": 3300,
+    "frozen-priority": 3300
+  },
+  "invalid_rows": 9900,
+  "original_sha256": "c65a12354bf3bf4280763de9064aaa30b8c6878a8f1ccf1efc82105e72d2df7c",
+  "primary_metrics_unchanged": true
+}

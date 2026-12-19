@@ -1,0 +1,14 @@
+{
+  "historical_archive_sha256": "6670d9da9d2722296717e6cebc23b1cbd81fc5a58d909cc54296fbfbdfc0469d",
+  "canonical_membership_sha256": "2112f469b849544510ed5f846e55f610a57b3c2ae3f00b7a568a0fd7a3a3cf66",
+  "fields": [
+    "incident_key",
+    "org_key",
+    "UTC timestamp (ISO 8601)",
+    "binary label"
+  ],
+  "serialization": "sorted tuples, UTF-8 JSON, ensure_ascii=False, separators=(comma, colon)",
+  "expected_rows": 59019,
+  "expected_prior_evaluation_rows": 52394,
+  "source": "Verified historical preliminary sample; fingerprint only, no incident-level records distributed."
+}

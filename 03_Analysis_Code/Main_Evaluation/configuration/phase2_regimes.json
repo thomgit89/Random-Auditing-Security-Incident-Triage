@@ -1,0 +1,335 @@
+{
+  "phase": "2",
+  "frozen_at_utc": "2026-11-16T03:50:00Z",
+  "evaluation_days": [
+    "2024-06-04",
+    "2024-06-16"
+  ],
+  "development_group": "dev",
+  "training_cutoff_exclusive": "2024-06-04",
+  "model": "SGD_original",
+  "alpha": 0.0001,
+  "feature_source": "experiment_config.json",
+  "definitions": [
+    {
+      "regime": "R-size",
+      "level": "5",
+      "draw": 0,
+      "seed": 11,
+      "fraction": 0.05
+    },
+    {
+      "regime": "R-size",
+      "level": "5",
+      "draw": 1,
+      "seed": 23,
+      "fraction": 0.05
+    },
+    {
+      "regime": "R-size",
+      "level": "5",
+      "draw": 2,
+      "seed": 47,
+      "fraction": 0.05
+    },
+    {
+      "regime": "R-size",
+      "level": "5",
+      "draw": 3,
+      "seed": 59,
+      "fraction": 0.05
+    },
+    {
+      "regime": "R-size",
+      "level": "5",
+      "draw": 4,
+      "seed": 71,
+      "fraction": 0.05
+    },
+    {
+      "regime": "R-size",
+      "level": "10",
+      "draw": 0,
+      "seed": 11,
+      "fraction": 0.1
+    },
+    {
+      "regime": "R-size",
+      "level": "10",
+      "draw": 1,
+      "seed": 23,
+      "fraction": 0.1
+    },
+    {
+      "regime": "R-size",
+      "level": "10",
+      "draw": 2,
+      "seed": 47,
+      "fraction": 0.1
+    },
+    {
+      "regime": "R-size",
+      "level": "10",
+      "draw": 3,
+      "seed": 59,
+      "fraction": 0.1
+    },
+    {
+      "regime": "R-size",
+      "level": "10",
+      "draw": 4,
+      "seed": 71,
+      "fraction": 0.1
+    },
+    {
+      "regime": "R-size",
+      "level": "25",
+      "draw": 0,
+      "seed": 11,
+      "fraction": 0.25
+    },
+    {
+      "regime": "R-size",
+      "level": "25",
+      "draw": 1,
+      "seed": 23,
+      "fraction": 0.25
+    },
+    {
+      "regime": "R-size",
+      "level": "25",
+      "draw": 2,
+      "seed": 47,
+      "fraction": 0.25
+    },
+    {
+      "regime": "R-size",
+      "level": "25",
+      "draw": 3,
+      "seed": 59,
+      "fraction": 0.25
+    },
+    {
+      "regime": "R-size",
+      "level": "25",
+      "draw": 4,
+      "seed": 71,
+      "fraction": 0.25
+    },
+    {
+      "regime": "R-size",
+      "level": "50",
+      "draw": 0,
+      "seed": 11,
+      "fraction": 0.5
+    },
+    {
+      "regime": "R-size",
+      "level": "50",
+      "draw": 1,
+      "seed": 23,
+      "fraction": 0.5
+    },
+    {
+      "regime": "R-size",
+      "level": "50",
+      "draw": 2,
+      "seed": 47,
+      "fraction": 0.5
+    },
+    {
+      "regime": "R-size",
+      "level": "50",
+      "draw": 3,
+      "seed": 59,
+      "fraction": 0.5
+    },
+    {
+      "regime": "R-size",
+      "level": "50",
+      "draw": 4,
+      "seed": 71,
+      "fraction": 0.5
+    },
+    {
+      "regime": "R-size",
+      "level": "100",
+      "draw": 0,
+      "seed": 11,
+      "fraction": 1.0
+    },
+    {
+      "regime": "R-coverage",
+      "level": "0",
+      "draw": 0,
+      "seed": 11,
+      "cap": 10000
+    },
+    {
+      "regime": "R-coverage",
+      "level": "0",
+      "draw": 1,
+      "seed": 23,
+      "cap": 10000
+    },
+    {
+      "regime": "R-coverage",
+      "level": "0",
+      "draw": 2,
+      "seed": 47,
+      "cap": 10000
+    },
+    {
+      "regime": "R-coverage",
+      "level": "25",
+      "draw": 0,
+      "seed": 11,
+      "cap": 10000
+    },
+    {
+      "regime": "R-coverage",
+      "level": "25",
+      "draw": 1,
+      "seed": 23,
+      "cap": 10000
+    },
+    {
+      "regime": "R-coverage",
+      "level": "25",
+      "draw": 2,
+      "seed": 47,
+      "cap": 10000
+    },
+    {
+      "regime": "R-coverage",
+      "level": "50",
+      "draw": 0,
+      "seed": 11,
+      "cap": 10000
+    },
+    {
+      "regime": "R-coverage",
+      "level": "50",
+      "draw": 1,
+      "seed": 23,
+      "cap": 10000
+    },
+    {
+      "regime": "R-coverage",
+      "level": "50",
+      "draw": 2,
+      "seed": 47,
+      "cap": 10000
+    },
+    {
+      "regime": "R-coverage",
+      "level": "75",
+      "draw": 0,
+      "seed": 11,
+      "cap": 10000
+    },
+    {
+      "regime": "R-coverage",
+      "level": "75",
+      "draw": 1,
+      "seed": 23,
+      "cap": 10000
+    },
+    {
+      "regime": "R-coverage",
+      "level": "75",
+      "draw": 2,
+      "seed": 47,
+      "cap": 10000
+    },
+    {
+      "regime": "R-coverage",
+      "level": "100",
+      "draw": 0,
+      "seed": 11,
+      "cap": 10000
+    },
+    {
+      "regime": "R-coverage",
+      "level": "100",
+      "draw": 1,
+      "seed": 23,
+      "cap": 10000
+    },
+    {
+      "regime": "R-coverage",
+      "level": "100",
+      "draw": 2,
+      "seed": 47,
+      "cap": 10000
+    },
+    {
+      "regime": "R-recency",
+      "level": "pre_june3",
+      "draw": 0,
+      "seed": 11,
+      "cap": 10000
+    },
+    {
+      "regime": "R-recency",
+      "level": "pre_june3",
+      "draw": 1,
+      "seed": 23,
+      "cap": 10000
+    },
+    {
+      "regime": "R-recency",
+      "level": "pre_june3",
+      "draw": 2,
+      "seed": 47,
+      "cap": 10000
+    },
+    {
+      "regime": "R-recency",
+      "level": "june3_only",
+      "draw": 0,
+      "seed": 11,
+      "cap": 10000
+    },
+    {
+      "regime": "R-recency",
+      "level": "june3_only",
+      "draw": 1,
+      "seed": 23,
+      "cap": 10000
+    },
+    {
+      "regime": "R-recency",
+      "level": "june3_only",
+      "draw": 2,
+      "seed": 47,
+      "cap": 10000
+    }
+  ],
+  "gate": {
+    "weak_auroc_max": 0.6,
+    "minimum_intermediate_levels": 2,
+    "minimum_neighbor_auroc_gap": 0.03
+  },
+  "phase1_monitoring": {
+    "estimator": "E2",
+    "window": 1,
+    "interval": "analytic",
+    "audit_floor": 0.1,
+    "audit_ceiling": 0.5
+  },
+  "coverage_definition": {
+    "holdout_orgs": "all streams, evaluation dates 2024-06-04..2024-06-16, org_key and ts only",
+    "eligible": "org_key not in H OR sha256(cov|org_key) mod 100 < c",
+    "levels": [
+      0,
+      25,
+      50,
+      75,
+      100
+    ],
+    "n_cov": "min(10000, minimum eligible history pool across coverage levels)",
+    "binary_class_failure": "STOP, no substitution"
+  },
+  "configuration_sha256": "1426eb72c79688e707f3f67e91285eab74afb612f85ccb6c7004d82a3382ea0a"
+}

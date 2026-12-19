@@ -1,0 +1,64 @@
+{
+  "criteria": {
+    "all_draws_have_both_classes": true,
+    "two_interior_levels_separated": false,
+    "weak_rsmall_level_mean_at_most_060": true
+  },
+  "interior_gaps": [
+    {
+      "left_gap": 0.060954334658802956,
+      "level": 250,
+      "right_gap": 0.0747028794034017,
+      "separated": true
+    },
+    {
+      "left_gap": 0.0747028794034017,
+      "level": 500,
+      "right_gap": 0.015003318608850624,
+      "separated": false
+    },
+    {
+      "left_gap": 0.015003318608850624,
+      "level": 1000,
+      "right_gap": 0.04543004054586253,
+      "separated": false
+    },
+    {
+      "left_gap": 0.04543004054586253,
+      "level": 2000,
+      "right_gap": 0.02141541528544777,
+      "separated": false
+    },
+    {
+      "left_gap": 0.02141541528544777,
+      "level": 3747,
+      "right_gap": 0.04272603400992403,
+      "separated": false
+    }
+  ],
+  "ladder_level_means": {
+    "100": 0.545364555235383,
+    "1000": 0.6960250879064382,
+    "2000": 0.7414551284523008,
+    "250": 0.6063188898941859,
+    "3747": 0.7628705437377485,
+    "500": 0.6810217692975876,
+    "74958": 0.8055965777476726
+  },
+  "ladder_monotone_nondecreasing": true,
+  "minimum_gap": 0.03,
+  "observed_draws": 31,
+  "required_draws": 31,
+  "required_interior_count": 2,
+  "rsmall_level_means": {
+    "100": 0.545364555235383,
+    "1000": 0.6960250879064382,
+    "2000": 0.7414551284523008,
+    "250": 0.6063188898941859,
+    "500": 0.6810217692975876
+  },
+  "separated_interior_levels": [
+    250
+  ],
+  "status": "FAIL"
+}

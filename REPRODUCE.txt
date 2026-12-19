@@ -1,0 +1,91 @@
+Random Auditing for Security Incident Triage Under Delayed Feedback:
+Learning, Monitoring, and Detection Trade-offs
+
+Reproduction instructions
+
+1. Verify the distribution
+   Python 3.12 is recommended. At the repository root:
+       python Verify_Package.py
+
+2. Check reported numerical results (no model training or raw data required)
+   Windows: run 09_Verification/Run_Verification.bat.
+   Alternatively, from the root:
+       python -m pip install -r 09_Verification/requirements.txt
+       python 09_Verification/Verify_Results.py
+   New records are written to generated/verification/. The supplied numerical
+   comparison covers 821 values in 21 manuscript and supplementary tables;
+   all agreed at printed precision. This does not verify every manuscript claim.
+
+3. Obtain the dataset
+   Microsoft GUIDE, CDLA-Permissive-2.0:
+   https://www.kaggle.com/datasets/Microsoft/microsoft-security-incident-prediction
+   Place GUIDE_Train.csv in data/ at the repository root. Required SHA-256:
+   3d6c286e1353236b3457a011a20cb9a8cec26a589ab685dab31dad261d47b8c3
+
+   The dataset is not redistributed. The preliminary sample is reconstructed
+   from the same source and checked against the canonical fingerprint in
+   02_Dataset_and_Cohort/Preliminary_Membership_Fingerprint.json. If reconstruction
+   does not match, the program stops. The authentic historical sample can
+   alternatively be placed privately in data/preliminary_eligible_incidents.csv.gz.
+
+4. Main evaluation (from 03_Analysis_Code/Main_Evaluation)
+   Use a separate virtual environment and install requirements.txt.
+       python RUN_PHASE0.py --data ../../data/GUIDE_Train.csv --output results/phase0
+       python RUN_PHASE1.py --incidents results/phase0/ingestion/eligible_incidents.csv.gz --assignments results/phase0/phase0_organization_assignments.csv --output results/phase1
+       python RUN_PHASE2.py --incidents results/phase0/ingestion/eligible_incidents.csv.gz --assignments results/phase0/phase0_organization_assignments.csv
+       python RUN_PHASE2b.py --incidents results/phase0/ingestion/eligible_incidents.csv.gz --assignments results/phase0/phase0_organization_assignments.csv
+       python RUN_PHASE3.py --incidents results/phase0/ingestion/eligible_incidents.csv.gz --assignments results/phase0/phase0_organization_assignments.csv
+       python RUN_PHASE4.py --mode evaluation --authorize-evaluation a42365dae73b80281a0d734dad40cd1a4099bd85f11b4674e058d4150f3b0b0b --incidents results/phase0/ingestion/eligible_incidents.csv.gz --assignments results/phase0/phase0_organization_assignments.csv --selected reference_results/phase3/selected_policies.json --output results/phase4
+       python ANALYZE_PHASE4.py --results results/phase4
+
+   Both alternative starting-quality regimes failed their scientific criteria.
+   Follow the frozen design decisions in PREREG_NOTES.md; do not treat the
+   failed gates as successful. Phase 4 uses the frozen development selection.
+   To recompute original estimates from archived records without training:
+       python ANALYZE_PHASE4.py --results reference_results/phase4 --output ../../generated/main_estimates
+
+5. Post hoc replay
+   Windows: run Run_Post_Hoc_Replays.bat from the root.
+   It creates a Python 3.12 environment using the recorded package lock.
+   On other platforms install 03_Analysis_Code/Post_Hoc_Replays/requirements.txt
+   in a separate virtual environment and run:
+       python 03_Analysis_Code/Post_Hoc_Replays/run_revision.py
+   Generated results are stored in generated/post_hoc_replays/.
+   The recorded post hoc environment uses Python 3.12.10 and Windows;
+   exact historical main-evaluation library versions are unavailable. Strict
+   floating-point identity tests may be platform-sensitive.
+
+6. Figures
+   Windows: run 08_Figures/Source/Regenerate_Figures.bat.
+   Alternatively install its requirements and run diagrams.py and charts.py
+   from 08_Figures/Source. The figures use the distributed plot data.
+
+Scientific provenance and interpretation
+
+- The main evaluation comprises 4,200 trajectories and 54,600 daily records.
+  Post hoc replays comprise 5,300 trajectories and 68,900 daily records.
+  Neither primary hypothesis was established; do not pool the two evaluations.
+- PREREGISTRATION.md is the exact hash-locked original analysis protocol.
+  Despite its original draft status line, it was fixed by recording its hash,
+  not publicly preregistered. PREREG_NOTES.md preserves the scientific decision
+  chronology. Before main policy comparisons, data preparation had read grades
+  and aggregate counts. The preliminary and main cohorts overlap.
+- Monitoring estimates for 9,900 records lacking audit support are unavailable
+  in the corrected data. The historical original daily file is preserved.
+  Primary outcomes are unchanged.
+- After excluding 13 June, some original secondary estimates use remaining
+  stream-days; supplementary tables use equal-stream weighting. Primary
+  contrasts use equal-stream weighting in both.
+- The main evaluation and post hoc baseline differ numerically. The targeted
+  14-trajectory comparison agrees within 5e-11 in a common environment.
+  The historical baseline mean absolute normalized-recall difference is
+  0.003924 and maximum 0.354067. Exact historical cause was not isolated.
+  See Supplementary Section S8; use the post hoc baseline for its scenarios.
+- Full historical development daily records are unavailable in this
+  distribution. The Phase 3 historical hash list refers to dev_policy_daily.csv
+  and integrity.json, which were not supplied, and an omitted redundant report.
+  Development summaries and the frozen policy selection are available.
+  A fresh replay is needed to regenerate the missing daily records; exact
+  historical reproduction is not guaranteed.
+- Code, dataset and typeface licenses are separate. See LICENSE and the bundled
+  typeface license. Cite the article and the distribution using CITATION.cff.

@@ -1,0 +1,20 @@
+field,role,decision,status,scientific_note
+OrgId,incident grouping,DO_NOT_PREDICT,required,organization namespace; source may still reflect organization selection
+IncidentId,incident grouping,DO_NOT_PREDICT,required,only unique within OrgId
+Timestamp,chronology,DO_NOT_PREDICT,required,earliest evidence timestamp not analyst grade completion time
+IncidentGrade,oracle target,DO_NOT_PREDICT,required,known released data grade; not complete unseen production outcomes
+DetectorId,predictive candidate,ALLOW_EARLIEST_ROW,assumed_available,verify metadata provenance at detector firing time
+AlertTitle,predictive candidate,ALLOW_EARLIEST_ROW,assumed_available,code or title may encode detector taxonomy; domain review
+Category,predictive candidate,ALLOW_EARLIEST_ROW,assumed_available,first-record value only
+EntityType,predictive candidate,ALLOW_EARLIEST_ROW,assumed_available,might reflect correlation rather than raw detection
+EvidenceRole,predictive candidate,ALLOW_EARLIEST_ROW,assumed_available,might reflect correlation rather than raw detection
+Id,identifier,EXCLUDE,leakage_risk,may encode organization incident
+AlertId,identifier,EXCLUDE,leakage_risk,identifier shortcut
+ActionGrouped,post-investigation descriptor,EXCLUDE,post_outcome_risk,remediation label or action
+ActionGranular,post-investigation descriptor,EXCLUDE,post_outcome_risk,remediation label or action
+LastVerdict,post-investigation descriptor,EXCLUDE,post_outcome_risk,potential final investigation state
+SuspicionLevel,unspecified timing,EXCLUDE,timing_unknown,potential future judgement
+ThreatFamily,unspecified timing,EXCLUDE,timing_unknown,potential analyst threat assignment
+MitreTechniques,unspecified timing,EXCLUDE,timing_unknown,may reflect post-investigation enrichment
+IpAddress,identifier,EXCLUDE,high_cardinality_identity,possible organization shortcut
+Usage,competition metadata,EXCLUDE,partition_label,never predict from Public or Private competition membership

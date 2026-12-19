@@ -1,0 +1,138 @@
+{
+  "status": "POST_HOC_EXPLORATORY_FIXED_HOLDOUT",
+  "source_sample_sha256": "6670d9da9d2722296717e6cebc23b1cbd81fc5a58d909cc54296fbfbdfc0469d",
+  "source_csv_sha256": "3d6c286e1353236b3457a011a20cb9a8cec26a589ab685dab31dad261d47b8c3",
+  "evaluation_days": [
+    "2024-06-04",
+    "2024-06-05",
+    "2024-06-06",
+    "2024-06-07",
+    "2024-06-08",
+    "2024-06-09",
+    "2024-06-10",
+    "2024-06-11",
+    "2024-06-12",
+    "2024-06-13",
+    "2024-06-14",
+    "2024-06-15",
+    "2024-06-16"
+  ],
+  "histories": {
+    "short": "timestamps before June 3, 2024",
+    "expanded": "timestamps before June 4, 2024; June 3 labels are part of source training, not an independent evaluation"
+  },
+  "development_day": "2024-06-03",
+  "models": [
+    "SGD_original",
+    "SGD_regularized",
+    "MultinomialNB"
+  ],
+  "seeds": [
+    11,
+    23,
+    47
+  ],
+  "delays": [
+    1
+  ],
+  "review_budget": 0.08,
+  "audit_share": 0.2,
+  "evaluation_fraction": 0.1,
+  "policies": {
+    "priority_naive": [
+      "priority",
+      "dynamic",
+      true
+    ],
+    "priority_audit_naive": [
+      "priority_audit",
+      "dynamic",
+      true
+    ],
+    "frozen_priority": [
+      "priority",
+      "frozen",
+      false
+    ],
+    "fixed_priority_adaptive": [
+      "priority",
+      "frozen",
+      true
+    ],
+    "fixed_priority_audit_adaptive": [
+      "priority_audit",
+      "frozen",
+      true
+    ],
+    "fixed_priority_audit_frozen": [
+      "priority_audit",
+      "frozen",
+      false
+    ],
+    "random_naive": [
+      "random",
+      "dynamic",
+      true
+    ],
+    "frozen_random": [
+      "random",
+      "frozen",
+      false
+    ]
+  },
+  "comparisons": {
+    "H1_review_gap_priority_minus_random": [
+      "priority_naive",
+      "random_naive",
+      "reviewed_minus_population_tpr"
+    ],
+    "H2_adaptive_audit_minus_priority": [
+      "priority_audit_naive",
+      "priority_naive",
+      "recall_at_evaluation_budget"
+    ],
+    "C1_update_effect_fixed_reviews": [
+      "fixed_priority_adaptive",
+      "frozen_priority",
+      "recall_at_evaluation_budget"
+    ],
+    "C2_audit_effect_fixed_policy": [
+      "fixed_priority_audit_adaptive",
+      "fixed_priority_adaptive",
+      "recall_at_evaluation_budget"
+    ],
+    "C3_feedback_selection_effect": [
+      "priority_naive",
+      "fixed_priority_adaptive",
+      "recall_at_evaluation_budget"
+    ],
+    "C4_update_effect_random_reviews": [
+      "random_naive",
+      "frozen_random",
+      "recall_at_evaluation_budget"
+    ],
+    "C5_frozen_audit_no_learning": [
+      "fixed_priority_audit_frozen",
+      "frozen_priority",
+      "recall_at_evaluation_budget"
+    ]
+  },
+  "feature_allowlist": [
+    "DetectorId",
+    "AlertTitle",
+    "Category",
+    "EntityType",
+    "EvidenceRole"
+  ],
+  "forbidden_as_predictors": [
+    "org_key",
+    "y",
+    "ts",
+    "grade",
+    "incident_key"
+  ],
+  "outcome_truth_firewall": "prequential scores before same-day review; only selected labels at t+1+delay are released",
+  "organization_grouping": "Fixed organization groups from pre-June-3 reference warmup for every classifier and history; groups do not change when expanded training adds June 3",
+  "not_claimed": "observational field causality, universal generalization, prospective registration or external replication",
+  "device": "CPU_REFERENCE_SKLEARN"
+}

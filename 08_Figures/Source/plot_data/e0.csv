@@ -1,0 +1,5 @@
+config_id,E0_bias
+fixed_010,0.6838430781
+fixed_020,0.642712711
+fixed_040,0.5635769122
+adaptive_EWMA_tau35_k2p0,0.5749804744

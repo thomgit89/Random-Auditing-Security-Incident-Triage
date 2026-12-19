@@ -1,0 +1,56 @@
+type,number,content,source,in_automatic_verification
+Table,1,Literature comparison,cited publications,no
+Table,2,Research questions and evidence,05_Main_Evaluation_Results/Estimates_Prespecified_Analyses.json,no
+Table,3,Data access by stage,03_Analysis_Code/Main_Evaluation/PREREGISTRATION.md; 03_Analysis_Code/Main_Evaluation/research/phase0.py,no
+Table,4,Stream characteristics,02_Dataset_and_Cohort/Stream_Day_Counts.csv; 02_Dataset_and_Cohort/Stream_Assignment_Summary.json,no
+Table,5,Replay algorithm,03_Analysis_Code/Main_Evaluation/research/phase4.py,no
+Table,6,Policy search grid,03_Analysis_Code/Main_Evaluation/configuration/phase3_policies.json,no
+Table,7,Primary comparisons,05_Main_Evaluation_Results/daily_records_main_evaluation.csv.gz,yes
+Table,8,Primary contrasts by history,05_Main_Evaluation_Results/daily_records_main_evaluation.csv.gz,yes
+Table,9,Sensitivity analyses,05_Main_Evaluation_Results/daily_records_main_evaluation.csv.gz; 05_Main_Evaluation_Results/Estimates_Prespecified_Analyses.json (bootstrap),yes
+Table,10,"Monitoring, pooled",05_Main_Evaluation_Results/daily_records_main_evaluation.csv.gz,yes
+Table,11,Monitoring intervals,06_Post_Hoc_Replay_Results/daily_records_post_hoc_replays.csv.gz,yes
+Table,12,Matched-review contrasts,05_Main_Evaluation_Results/daily_records_main_evaluation.csv.gz,yes
+Table,13,Random against priority labels,05_Main_Evaluation_Results/daily_records_main_evaluation.csv.gz,yes
+Table,14,Policy means,05_Main_Evaluation_Results/daily_records_main_evaluation.csv.gz,yes
+Table,15,Paired policy comparisons,05_Main_Evaluation_Results/daily_records_main_evaluation.csv.gz,yes
+Table,16,Secondary classifiers,05_Main_Evaluation_Results/daily_records_main_evaluation.csv.gz,yes
+Table,17,Drift by stream,05_Main_Evaluation_Results/daily_records_main_evaluation.csv.gz,yes
+Table,18,Early and late contrasts,05_Main_Evaluation_Results/daily_records_main_evaluation.csv.gz,yes
+Table,19,Seen and unseen organizations,06_Post_Hoc_Replay_Results/daily_records_organization_subgroups.csv.gz,yes
+Table,20,Constant audit share,06_Post_Hoc_Replay_Results/daily_records_post_hoc_replays.csv.gz,yes
+Table,S4,Configuration,03_Analysis_Code/Main_Evaluation,no
+Table,S5,Monitoring window and interval,04_Development_Results/Monitoring_Estimator_Selection.md,no
+Table,S17,Monitoring by stream,05_Main_Evaluation_Results/daily_records_main_evaluation.csv.gz,yes
+Table,S7,Raw recall by stream,05_Main_Evaluation_Results/daily_records_main_evaluation.csv.gz,yes
+Table,S8,Regret,05_Main_Evaluation_Results/daily_records_main_evaluation.csv.gz,yes
+Table,S9,Policy means without 13 June,05_Main_Evaluation_Results/daily_records_main_evaluation.csv.gz,yes
+Table,S10,Contrasts without 13 June,05_Main_Evaluation_Results/daily_records_main_evaluation.csv.gz,yes
+Table,S12,Variance components,05_Main_Evaluation_Results/Estimates_Prespecified_Analyses.json,no
+Table,S20,Agreement of the two baselines,05_Main_Evaluation_Results/daily_records_main_evaluation.csv.gz; 06_Post_Hoc_Replay_Results/daily_records_post_hoc_replays.csv.gz,yes
+Table,S26,Training size,06_Post_Hoc_Replay_Results/daily_records_post_hoc_replays.csv.gz,yes
+Figure,1,study_design,08_Figures/PDF/study_design.pdf; drawn by 08_Figures/Source,see corresponding tables
+Figure,2,data_flow,08_Figures/PDF/data_flow.pdf; drawn by 08_Figures/Source,see corresponding tables
+Figure,3,data_landscape,08_Figures/PDF/data_landscape.pdf; drawn by 08_Figures/Source,see corresponding tables
+Figure,4,architecture,08_Figures/PDF/architecture.pdf; drawn by 08_Figures/Source,see corresponding tables
+Figure,5,sampling_target,08_Figures/PDF/sampling_target.pdf; drawn by 08_Figures/Source,see corresponding tables
+Figure,6,control_design,08_Figures/PDF/control_design.pdf; drawn by 08_Figures/Source,see corresponding tables
+Figure,7,development_results,08_Figures/PDF/development_results.pdf; drawn by 08_Figures/Source,see corresponding tables
+Figure,8,primary_results,08_Figures/PDF/primary_results.pdf; drawn by 08_Figures/Source,see corresponding tables
+Figure,9,monitoring_truth,08_Figures/PDF/monitoring_truth.pdf; drawn by 08_Figures/Source,see corresponding tables
+Figure,10,monitoring_streams,08_Figures/PDF/monitoring_streams.pdf; drawn by 08_Figures/Source,see corresponding tables
+Figure,11,interval_calibration,08_Figures/PDF/interval_calibration.pdf; drawn by 08_Figures/Source,see corresponding tables
+Figure,12,interval_example,08_Figures/PDF/interval_example.pdf; drawn by 08_Figures/Source,see corresponding tables
+Figure,13,updating_effects,08_Figures/PDF/updating_effects.pdf; drawn by 08_Figures/Source,see corresponding tables
+Figure,14,ranking_detection,08_Figures/PDF/ranking_detection.pdf; drawn by 08_Figures/Source,see corresponding tables
+Figure,15,paired_comparisons,08_Figures/PDF/paired_comparisons.pdf; drawn by 08_Figures/Source,see corresponding tables
+Figure,16,daily_trajectories,08_Figures/PDF/daily_trajectories.pdf; drawn by 08_Figures/Source,see corresponding tables
+Figure,17,drift_analysis,08_Figures/PDF/drift_analysis.pdf; drawn by 08_Figures/Source,see corresponding tables
+Figure,18,sensitivity_forest,08_Figures/PDF/sensitivity_forest.pdf; drawn by 08_Figures/Source,see corresponding tables
+Figure,19,budget_delay_response,08_Figures/PDF/budget_delay_response.pdf; drawn by 08_Figures/Source,see corresponding tables
+Figure,20,organization_subgroups,08_Figures/PDF/organization_subgroups.pdf; drawn by 08_Figures/Source,see corresponding tables
+Figure,21,constant_share,08_Figures/PDF/constant_share.pdf; drawn by 08_Figures/Source,see corresponding tables
+Figure,S3,supp_scenario_means,08_Figures/PDF/supp_scenario_means.pdf; drawn by 08_Figures/Source,see corresponding tables
+Figure,S1,supp_monitoring_scenarios,08_Figures/PDF/supp_monitoring_scenarios.pdf; drawn by 08_Figures/Source,see corresponding tables
+Figure,S2,supp_replay_agreement,08_Figures/PDF/supp_replay_agreement.pdf; drawn by 08_Figures/Source,see corresponding tables
+Figure,S4,supp_training_size,08_Figures/PDF/supp_training_size.pdf; drawn by 08_Figures/Source,see corresponding tables

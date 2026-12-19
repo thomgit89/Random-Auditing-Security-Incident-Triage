@@ -1,0 +1,267 @@
+{
+  "phase": "2b",
+  "designation": "new development-only experiment, declared after Phase 2 FAIL",
+  "training_cutoff_exclusive": "2024-06-04",
+  "development_group": "dev",
+  "evaluation_days": [
+    "2024-06-04",
+    "2024-06-16"
+  ],
+  "expected_full_history_size": 74958,
+  "model": "SGD_original",
+  "alpha": 0.0001,
+  "random_state": 99,
+  "feature_source": "experiment_config.json",
+  "n_hash_features": 32768,
+  "definitions": [
+    {
+      "regime": "R-small",
+      "level": "100",
+      "draw": 0,
+      "seed": 11,
+      "size": 100
+    },
+    {
+      "regime": "R-small",
+      "level": "100",
+      "draw": 1,
+      "seed": 23,
+      "size": 100
+    },
+    {
+      "regime": "R-small",
+      "level": "100",
+      "draw": 2,
+      "seed": 47,
+      "size": 100
+    },
+    {
+      "regime": "R-small",
+      "level": "100",
+      "draw": 3,
+      "seed": 59,
+      "size": 100
+    },
+    {
+      "regime": "R-small",
+      "level": "100",
+      "draw": 4,
+      "seed": 71,
+      "size": 100
+    },
+    {
+      "regime": "R-small",
+      "level": "250",
+      "draw": 0,
+      "seed": 11,
+      "size": 250
+    },
+    {
+      "regime": "R-small",
+      "level": "250",
+      "draw": 1,
+      "seed": 23,
+      "size": 250
+    },
+    {
+      "regime": "R-small",
+      "level": "250",
+      "draw": 2,
+      "seed": 47,
+      "size": 250
+    },
+    {
+      "regime": "R-small",
+      "level": "250",
+      "draw": 3,
+      "seed": 59,
+      "size": 250
+    },
+    {
+      "regime": "R-small",
+      "level": "250",
+      "draw": 4,
+      "seed": 71,
+      "size": 250
+    },
+    {
+      "regime": "R-small",
+      "level": "500",
+      "draw": 0,
+      "seed": 11,
+      "size": 500
+    },
+    {
+      "regime": "R-small",
+      "level": "500",
+      "draw": 1,
+      "seed": 23,
+      "size": 500
+    },
+    {
+      "regime": "R-small",
+      "level": "500",
+      "draw": 2,
+      "seed": 47,
+      "size": 500
+    },
+    {
+      "regime": "R-small",
+      "level": "500",
+      "draw": 3,
+      "seed": 59,
+      "size": 500
+    },
+    {
+      "regime": "R-small",
+      "level": "500",
+      "draw": 4,
+      "seed": 71,
+      "size": 500
+    },
+    {
+      "regime": "R-small",
+      "level": "1000",
+      "draw": 0,
+      "seed": 11,
+      "size": 1000
+    },
+    {
+      "regime": "R-small",
+      "level": "1000",
+      "draw": 1,
+      "seed": 23,
+      "size": 1000
+    },
+    {
+      "regime": "R-small",
+      "level": "1000",
+      "draw": 2,
+      "seed": 47,
+      "size": 1000
+    },
+    {
+      "regime": "R-small",
+      "level": "1000",
+      "draw": 3,
+      "seed": 59,
+      "size": 1000
+    },
+    {
+      "regime": "R-small",
+      "level": "1000",
+      "draw": 4,
+      "seed": 71,
+      "size": 1000
+    },
+    {
+      "regime": "R-small",
+      "level": "2000",
+      "draw": 0,
+      "seed": 11,
+      "size": 2000
+    },
+    {
+      "regime": "R-small",
+      "level": "2000",
+      "draw": 1,
+      "seed": 23,
+      "size": 2000
+    },
+    {
+      "regime": "R-small",
+      "level": "2000",
+      "draw": 2,
+      "seed": 47,
+      "size": 2000
+    },
+    {
+      "regime": "R-small",
+      "level": "2000",
+      "draw": 3,
+      "seed": 59,
+      "size": 2000
+    },
+    {
+      "regime": "R-small",
+      "level": "2000",
+      "draw": 4,
+      "seed": 71,
+      "size": 2000
+    },
+    {
+      "regime": "R-size",
+      "level": "5",
+      "draw": 0,
+      "seed": 11,
+      "fraction": 0.05,
+      "phase2_anchor_id": "R-size|5|0",
+      "expected_training_size": 3747
+    },
+    {
+      "regime": "R-size",
+      "level": "5",
+      "draw": 1,
+      "seed": 23,
+      "fraction": 0.05,
+      "phase2_anchor_id": "R-size|5|1",
+      "expected_training_size": 3747
+    },
+    {
+      "regime": "R-size",
+      "level": "5",
+      "draw": 2,
+      "seed": 47,
+      "fraction": 0.05,
+      "phase2_anchor_id": "R-size|5|2",
+      "expected_training_size": 3747
+    },
+    {
+      "regime": "R-size",
+      "level": "5",
+      "draw": 3,
+      "seed": 59,
+      "fraction": 0.05,
+      "phase2_anchor_id": "R-size|5|3",
+      "expected_training_size": 3747
+    },
+    {
+      "regime": "R-size",
+      "level": "5",
+      "draw": 4,
+      "seed": 71,
+      "fraction": 0.05,
+      "phase2_anchor_id": "R-size|5|4",
+      "expected_training_size": 3747
+    },
+    {
+      "regime": "R-size",
+      "level": "100",
+      "draw": 0,
+      "seed": 11,
+      "fraction": 1.0,
+      "phase2_anchor_id": "R-size|100|0",
+      "expected_training_size": 74958
+    }
+  ],
+  "gate": {
+    "weak_auroc_max": 0.6,
+    "minimum_intermediate_levels": 2,
+    "minimum_neighbor_auroc_gap": 0.03,
+    "ladder": [
+      100,
+      250,
+      500,
+      1000,
+      2000,
+      3747,
+      74958
+    ],
+    "require_all_binary_classes": true
+  },
+  "feasibility": {
+    "normalized_recall_reference": 0.209,
+    "phase1_mean_half_width": 0.1044
+  },
+  "configuration_sha256": "97cc8e5313f4ba5a8193000d089a4345da410a2153ef9f67684493fd473ac7a3"
+}

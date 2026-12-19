@@ -1,0 +1,212 @@
+{
+  "balance_rule": "largest organization share of each stream total over June 4-16; daily shares descriptive",
+  "development_bucket_count": 1,
+  "development_bucket_ids": [
+    0
+  ],
+  "development_days": [
+    "2024-06-04",
+    "2024-06-05",
+    "2024-06-06",
+    "2024-06-07",
+    "2024-06-08",
+    "2024-06-09",
+    "2024-06-10",
+    "2024-06-11",
+    "2024-06-12",
+    "2024-06-13",
+    "2024-06-14",
+    "2024-06-15",
+    "2024-06-16"
+  ],
+  "development_incidents": 97295,
+  "development_organizations": 857,
+  "development_positives": 15991,
+  "development_stream_group": "dev",
+  "dominant_organization_max_fraction": 0.5,
+  "dominated_streams": [],
+  "evaluation_bucket_ids": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "evaluation_days": [
+    "2024-06-04",
+    "2024-06-05",
+    "2024-06-06",
+    "2024-06-07",
+    "2024-06-08",
+    "2024-06-09",
+    "2024-06-10",
+    "2024-06-11",
+    "2024-06-12",
+    "2024-06-13",
+    "2024-06-14",
+    "2024-06-15",
+    "2024-06-16"
+  ],
+  "evaluation_group_count": 5,
+  "fallback_used": false,
+  "hash_bucket_count": 6,
+  "history_period_counts_by_group": {
+    "pre_2024_06_03": {
+      "0": {
+        "incidents": 2685,
+        "organizations": 111,
+        "positives": 835
+      },
+      "1": {
+        "incidents": 2034,
+        "organizations": 138,
+        "positives": 352
+      },
+      "2": {
+        "incidents": 3050,
+        "organizations": 111,
+        "positives": 390
+      },
+      "3": {
+        "incidents": 3720,
+        "organizations": 120,
+        "positives": 549
+      },
+      "4": {
+        "incidents": 1746,
+        "organizations": 128,
+        "positives": 664
+      },
+      "dev": {
+        "incidents": 2607,
+        "organizations": 144,
+        "positives": 895
+      }
+    },
+    "pre_2024_06_04": {
+      "0": {
+        "incidents": 12063,
+        "organizations": 434,
+        "positives": 2439
+      },
+      "1": {
+        "incidents": 13348,
+        "organizations": 460,
+        "positives": 2385
+      },
+      "2": {
+        "incidents": 10036,
+        "organizations": 430,
+        "positives": 3149
+      },
+      "3": {
+        "incidents": 15024,
+        "organizations": 410,
+        "positives": 2184
+      },
+      "4": {
+        "incidents": 11101,
+        "organizations": 461,
+        "positives": 2861
+      },
+      "dev": {
+        "incidents": 13386,
+        "organizations": 438,
+        "positives": 3467
+      }
+    }
+  },
+  "history_to_group_coverage": {
+    "pre_2024_06_03": {
+      "0": {
+        "coverage_fraction": 0.13647642679900746,
+        "evaluation_organizations": 806,
+        "seen_in_history": 110,
+        "unseen_in_history": 696
+      },
+      "1": {
+        "coverage_fraction": 0.1415929203539823,
+        "evaluation_organizations": 904,
+        "seen_in_history": 128,
+        "unseen_in_history": 776
+      },
+      "2": {
+        "coverage_fraction": 0.12198067632850242,
+        "evaluation_organizations": 828,
+        "seen_in_history": 101,
+        "unseen_in_history": 727
+      },
+      "3": {
+        "coverage_fraction": 0.13500597371565112,
+        "evaluation_organizations": 837,
+        "seen_in_history": 113,
+        "unseen_in_history": 724
+      },
+      "4": {
+        "coverage_fraction": 0.1373873873873874,
+        "evaluation_organizations": 888,
+        "seen_in_history": 122,
+        "unseen_in_history": 766
+      },
+      "dev": {
+        "coverage_fraction": 0.15869311551925322,
+        "evaluation_organizations": 857,
+        "seen_in_history": 136,
+        "unseen_in_history": 721
+      }
+    },
+    "pre_2024_06_04": {
+      "0": {
+        "coverage_fraction": 0.5,
+        "evaluation_organizations": 806,
+        "seen_in_history": 403,
+        "unseen_in_history": 403
+      },
+      "1": {
+        "coverage_fraction": 0.4579646017699115,
+        "evaluation_organizations": 904,
+        "seen_in_history": 414,
+        "unseen_in_history": 490
+      },
+      "2": {
+        "coverage_fraction": 0.47342995169082125,
+        "evaluation_organizations": 828,
+        "seen_in_history": 392,
+        "unseen_in_history": 436
+      },
+      "3": {
+        "coverage_fraction": 0.45280764635603343,
+        "evaluation_organizations": 837,
+        "seen_in_history": 379,
+        "unseen_in_history": 458
+      },
+      "4": {
+        "coverage_fraction": 0.4831081081081081,
+        "evaluation_organizations": 888,
+        "seen_in_history": 429,
+        "unseen_in_history": 459
+      },
+      "dev": {
+        "coverage_fraction": 0.4749124854142357,
+        "evaluation_organizations": 857,
+        "seen_in_history": 407,
+        "unseen_in_history": 450
+      }
+    }
+  },
+  "minimum_applied": 100,
+  "minimum_fallback": 50,
+  "minimum_primary": 100,
+  "non_dominated_evaluation_stream_count": 5,
+  "organization_assignment": "sha256(OrgId) first 8 bytes modulo 6; bucket 0 development; buckets 1-5 evaluation",
+  "phase4_reporting": "report with and without dominated evaluation streams",
+  "status": "PASS",
+  "stream_total_dominant_org_share": {
+    "0": 0.16662020073283415,
+    "1": 0.11610641369354506,
+    "2": 0.08604483007953724,
+    "3": 0.19671712678976153,
+    "4": 0.08718248882340475,
+    "dev": 0.09015879541600287
+  }
+}

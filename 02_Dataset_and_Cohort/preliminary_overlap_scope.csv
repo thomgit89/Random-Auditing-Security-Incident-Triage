@@ -1,0 +1,6 @@
+scope,incidents,overlap,prior_evaluation_overlap,overlap_fraction
+full_cohort,707108,59019,52394,0.083465326371643375
+current_development,97295,7975,7975,0.081967213114754092
+current_evaluation,529556,44419,44419,0.083879702996472516
+short_initial_training,15842,1295,0,0.081744729200858471
+expanded_initial_training,74958,6163,0,0.08221937618399637

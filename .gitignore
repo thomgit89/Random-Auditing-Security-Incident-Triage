@@ -1,0 +1,12 @@
+data/
+generated/
+**/.venv/
+**/__pycache__/
+**/.pytest_cache/
+**/out/
+**/results/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.tmp
+*.log

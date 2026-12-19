@@ -1,0 +1,7 @@
+streams,min_daily_incidents,streams_dominated,all_daily_at_least_100
+5,1718,0,True
+8,1252,0,True
+10,725,0,True
+12,366,0,True
+15,348,0,True
+20,231,2,True

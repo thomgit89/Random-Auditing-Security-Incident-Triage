@@ -1,0 +1,879 @@
+{
+  "phase": "3",
+  "scope": "development_only",
+  "model": "SGD_original",
+  "histories": [
+    {
+      "name": "short",
+      "cutoff_exclusive": "2024-06-03"
+    },
+    {
+      "name": "expanded",
+      "cutoff_exclusive": "2024-06-04"
+    }
+  ],
+  "seeds": [
+    11,
+    23,
+    47,
+    59,
+    71,
+    83,
+    97,
+    109,
+    127,
+    149
+  ],
+  "days": [
+    "2024-06-04",
+    "2024-06-05",
+    "2024-06-06",
+    "2024-06-07",
+    "2024-06-08",
+    "2024-06-09",
+    "2024-06-10",
+    "2024-06-11",
+    "2024-06-12",
+    "2024-06-13",
+    "2024-06-14",
+    "2024-06-15",
+    "2024-06-16"
+  ],
+  "budget": 0.08,
+  "delay": 2,
+  "top_fraction": 0.1,
+  "n_hash_features": 32768,
+  "features": [
+    "DetectorId",
+    "AlertTitle",
+    "Category",
+    "EntityType",
+    "EvidenceRole"
+  ],
+  "undefined_signal": "hold",
+  "ewma_beta": 0.5,
+  "share_min": 0.1,
+  "share_max": 0.5,
+  "daily_change_cap": 0.1,
+  "first_two_adaptive_shares": [
+    0.5,
+    0.5
+  ],
+  "objective": "mean_2_histories_10_seeds_equal_day_normalized_recall_at_10pct",
+  "selection_tolerance": 1e-12,
+  "definitions": [
+    {
+      "id": "fixed_000",
+      "family": "fixed",
+      "share": 0.0,
+      "diagnostic": false
+    },
+    {
+      "id": "fixed_010",
+      "family": "fixed",
+      "share": 0.1,
+      "diagnostic": false
+    },
+    {
+      "id": "fixed_020",
+      "family": "fixed",
+      "share": 0.2,
+      "diagnostic": false
+    },
+    {
+      "id": "fixed_040",
+      "family": "fixed",
+      "share": 0.4,
+      "diagnostic": false
+    },
+    {
+      "id": "fixed_100",
+      "family": "fixed",
+      "share": 1.0,
+      "diagnostic": false
+    },
+    {
+      "id": "decay_linear_a20_T02",
+      "family": "decay",
+      "a0": 0.2,
+      "T": 2,
+      "shape": "linear",
+      "diagnostic": false
+    },
+    {
+      "id": "decay_linear_a20_T04",
+      "family": "decay",
+      "a0": 0.2,
+      "T": 4,
+      "shape": "linear",
+      "diagnostic": false
+    },
+    {
+      "id": "decay_linear_a20_T06",
+      "family": "decay",
+      "a0": 0.2,
+      "T": 6,
+      "shape": "linear",
+      "diagnostic": false
+    },
+    {
+      "id": "decay_linear_a20_T09",
+      "family": "decay",
+      "a0": 0.2,
+      "T": 9,
+      "shape": "linear",
+      "diagnostic": false
+    },
+    {
+      "id": "decay_linear_a20_T13",
+      "family": "decay",
+      "a0": 0.2,
+      "T": 13,
+      "shape": "linear",
+      "diagnostic": false
+    },
+    {
+      "id": "decay_linear_a20_T20",
+      "family": "decay",
+      "a0": 0.2,
+      "T": 20,
+      "shape": "linear",
+      "diagnostic": false
+    },
+    {
+      "id": "decay_linear_a30_T02",
+      "family": "decay",
+      "a0": 0.3,
+      "T": 2,
+      "shape": "linear",
+      "diagnostic": false
+    },
+    {
+      "id": "decay_linear_a30_T04",
+      "family": "decay",
+      "a0": 0.3,
+      "T": 4,
+      "shape": "linear",
+      "diagnostic": false
+    },
+    {
+      "id": "decay_linear_a30_T06",
+      "family": "decay",
+      "a0": 0.3,
+      "T": 6,
+      "shape": "linear",
+      "diagnostic": false
+    },
+    {
+      "id": "decay_linear_a30_T09",
+      "family": "decay",
+      "a0": 0.3,
+      "T": 9,
+      "shape": "linear",
+      "diagnostic": false
+    },
+    {
+      "id": "decay_linear_a30_T13",
+      "family": "decay",
+      "a0": 0.3,
+      "T": 13,
+      "shape": "linear",
+      "diagnostic": false
+    },
+    {
+      "id": "decay_linear_a30_T20",
+      "family": "decay",
+      "a0": 0.3,
+      "T": 20,
+      "shape": "linear",
+      "diagnostic": false
+    },
+    {
+      "id": "decay_linear_a40_T02",
+      "family": "decay",
+      "a0": 0.4,
+      "T": 2,
+      "shape": "linear",
+      "diagnostic": false
+    },
+    {
+      "id": "decay_linear_a40_T04",
+      "family": "decay",
+      "a0": 0.4,
+      "T": 4,
+      "shape": "linear",
+      "diagnostic": false
+    },
+    {
+      "id": "decay_linear_a40_T06",
+      "family": "decay",
+      "a0": 0.4,
+      "T": 6,
+      "shape": "linear",
+      "diagnostic": false
+    },
+    {
+      "id": "decay_linear_a40_T09",
+      "family": "decay",
+      "a0": 0.4,
+      "T": 9,
+      "shape": "linear",
+      "diagnostic": false
+    },
+    {
+      "id": "decay_linear_a40_T13",
+      "family": "decay",
+      "a0": 0.4,
+      "T": 13,
+      "shape": "linear",
+      "diagnostic": false
+    },
+    {
+      "id": "decay_linear_a40_T20",
+      "family": "decay",
+      "a0": 0.4,
+      "T": 20,
+      "shape": "linear",
+      "diagnostic": false
+    },
+    {
+      "id": "decay_linear_a50_T02",
+      "family": "decay",
+      "a0": 0.5,
+      "T": 2,
+      "shape": "linear",
+      "diagnostic": false
+    },
+    {
+      "id": "decay_linear_a50_T04",
+      "family": "decay",
+      "a0": 0.5,
+      "T": 4,
+      "shape": "linear",
+      "diagnostic": false
+    },
+    {
+      "id": "decay_linear_a50_T06",
+      "family": "decay",
+      "a0": 0.5,
+      "T": 6,
+      "shape": "linear",
+      "diagnostic": false
+    },
+    {
+      "id": "decay_linear_a50_T09",
+      "family": "decay",
+      "a0": 0.5,
+      "T": 9,
+      "shape": "linear",
+      "diagnostic": false
+    },
+    {
+      "id": "decay_linear_a50_T13",
+      "family": "decay",
+      "a0": 0.5,
+      "T": 13,
+      "shape": "linear",
+      "diagnostic": false
+    },
+    {
+      "id": "decay_linear_a50_T20",
+      "family": "decay",
+      "a0": 0.5,
+      "T": 20,
+      "shape": "linear",
+      "diagnostic": false
+    },
+    {
+      "id": "decay_exponential_a20_T02",
+      "family": "decay",
+      "a0": 0.2,
+      "T": 2,
+      "shape": "exponential",
+      "diagnostic": false
+    },
+    {
+      "id": "decay_exponential_a20_T04",
+      "family": "decay",
+      "a0": 0.2,
+      "T": 4,
+      "shape": "exponential",
+      "diagnostic": false
+    },
+    {
+      "id": "decay_exponential_a20_T06",
+      "family": "decay",
+      "a0": 0.2,
+      "T": 6,
+      "shape": "exponential",
+      "diagnostic": false
+    },
+    {
+      "id": "decay_exponential_a20_T09",
+      "family": "decay",
+      "a0": 0.2,
+      "T": 9,
+      "shape": "exponential",
+      "diagnostic": false
+    },
+    {
+      "id": "decay_exponential_a20_T13",
+      "family": "decay",
+      "a0": 0.2,
+      "T": 13,
+      "shape": "exponential",
+      "diagnostic": false
+    },
+    {
+      "id": "decay_exponential_a20_T20",
+      "family": "decay",
+      "a0": 0.2,
+      "T": 20,
+      "shape": "exponential",
+      "diagnostic": false
+    },
+    {
+      "id": "decay_exponential_a30_T02",
+      "family": "decay",
+      "a0": 0.3,
+      "T": 2,
+      "shape": "exponential",
+      "diagnostic": false
+    },
+    {
+      "id": "decay_exponential_a30_T04",
+      "family": "decay",
+      "a0": 0.3,
+      "T": 4,
+      "shape": "exponential",
+      "diagnostic": false
+    },
+    {
+      "id": "decay_exponential_a30_T06",
+      "family": "decay",
+      "a0": 0.3,
+      "T": 6,
+      "shape": "exponential",
+      "diagnostic": false
+    },
+    {
+      "id": "decay_exponential_a30_T09",
+      "family": "decay",
+      "a0": 0.3,
+      "T": 9,
+      "shape": "exponential",
+      "diagnostic": false
+    },
+    {
+      "id": "decay_exponential_a30_T13",
+      "family": "decay",
+      "a0": 0.3,
+      "T": 13,
+      "shape": "exponential",
+      "diagnostic": false
+    },
+    {
+      "id": "decay_exponential_a30_T20",
+      "family": "decay",
+      "a0": 0.3,
+      "T": 20,
+      "shape": "exponential",
+      "diagnostic": false
+    },
+    {
+      "id": "decay_exponential_a40_T02",
+      "family": "decay",
+      "a0": 0.4,
+      "T": 2,
+      "shape": "exponential",
+      "diagnostic": false
+    },
+    {
+      "id": "decay_exponential_a40_T04",
+      "family": "decay",
+      "a0": 0.4,
+      "T": 4,
+      "shape": "exponential",
+      "diagnostic": false
+    },
+    {
+      "id": "decay_exponential_a40_T06",
+      "family": "decay",
+      "a0": 0.4,
+      "T": 6,
+      "shape": "exponential",
+      "diagnostic": false
+    },
+    {
+      "id": "decay_exponential_a40_T09",
+      "family": "decay",
+      "a0": 0.4,
+      "T": 9,
+      "shape": "exponential",
+      "diagnostic": false
+    },
+    {
+      "id": "decay_exponential_a40_T13",
+      "family": "decay",
+      "a0": 0.4,
+      "T": 13,
+      "shape": "exponential",
+      "diagnostic": false
+    },
+    {
+      "id": "decay_exponential_a40_T20",
+      "family": "decay",
+      "a0": 0.4,
+      "T": 20,
+      "shape": "exponential",
+      "diagnostic": false
+    },
+    {
+      "id": "decay_exponential_a50_T02",
+      "family": "decay",
+      "a0": 0.5,
+      "T": 2,
+      "shape": "exponential",
+      "diagnostic": false
+    },
+    {
+      "id": "decay_exponential_a50_T04",
+      "family": "decay",
+      "a0": 0.5,
+      "T": 4,
+      "shape": "exponential",
+      "diagnostic": false
+    },
+    {
+      "id": "decay_exponential_a50_T06",
+      "family": "decay",
+      "a0": 0.5,
+      "T": 6,
+      "shape": "exponential",
+      "diagnostic": false
+    },
+    {
+      "id": "decay_exponential_a50_T09",
+      "family": "decay",
+      "a0": 0.5,
+      "T": 9,
+      "shape": "exponential",
+      "diagnostic": false
+    },
+    {
+      "id": "decay_exponential_a50_T13",
+      "family": "decay",
+      "a0": 0.5,
+      "T": 13,
+      "shape": "exponential",
+      "diagnostic": false
+    },
+    {
+      "id": "decay_exponential_a50_T20",
+      "family": "decay",
+      "a0": 0.5,
+      "T": 20,
+      "shape": "exponential",
+      "diagnostic": false
+    },
+    {
+      "id": "adaptive_E2_tau15_k0p5",
+      "family": "adaptive",
+      "signal": "E2",
+      "tau": 0.15,
+      "kappa": 0.5,
+      "diagnostic": false
+    },
+    {
+      "id": "adaptive_E2_tau15_k1p0",
+      "family": "adaptive",
+      "signal": "E2",
+      "tau": 0.15,
+      "kappa": 1.0,
+      "diagnostic": false
+    },
+    {
+      "id": "adaptive_E2_tau15_k2p0",
+      "family": "adaptive",
+      "signal": "E2",
+      "tau": 0.15,
+      "kappa": 2.0,
+      "diagnostic": false
+    },
+    {
+      "id": "adaptive_E2_tau15_k4p0",
+      "family": "adaptive",
+      "signal": "E2",
+      "tau": 0.15,
+      "kappa": 4.0,
+      "diagnostic": false
+    },
+    {
+      "id": "adaptive_E2_tau25_k0p5",
+      "family": "adaptive",
+      "signal": "E2",
+      "tau": 0.25,
+      "kappa": 0.5,
+      "diagnostic": false
+    },
+    {
+      "id": "adaptive_E2_tau25_k1p0",
+      "family": "adaptive",
+      "signal": "E2",
+      "tau": 0.25,
+      "kappa": 1.0,
+      "diagnostic": false
+    },
+    {
+      "id": "adaptive_E2_tau25_k2p0",
+      "family": "adaptive",
+      "signal": "E2",
+      "tau": 0.25,
+      "kappa": 2.0,
+      "diagnostic": false
+    },
+    {
+      "id": "adaptive_E2_tau25_k4p0",
+      "family": "adaptive",
+      "signal": "E2",
+      "tau": 0.25,
+      "kappa": 4.0,
+      "diagnostic": false
+    },
+    {
+      "id": "adaptive_E2_tau35_k0p5",
+      "family": "adaptive",
+      "signal": "E2",
+      "tau": 0.35,
+      "kappa": 0.5,
+      "diagnostic": false
+    },
+    {
+      "id": "adaptive_E2_tau35_k1p0",
+      "family": "adaptive",
+      "signal": "E2",
+      "tau": 0.35,
+      "kappa": 1.0,
+      "diagnostic": false
+    },
+    {
+      "id": "adaptive_E2_tau35_k2p0",
+      "family": "adaptive",
+      "signal": "E2",
+      "tau": 0.35,
+      "kappa": 2.0,
+      "diagnostic": false
+    },
+    {
+      "id": "adaptive_E2_tau35_k4p0",
+      "family": "adaptive",
+      "signal": "E2",
+      "tau": 0.35,
+      "kappa": 4.0,
+      "diagnostic": false
+    },
+    {
+      "id": "adaptive_E2_tau45_k0p5",
+      "family": "adaptive",
+      "signal": "E2",
+      "tau": 0.45,
+      "kappa": 0.5,
+      "diagnostic": false
+    },
+    {
+      "id": "adaptive_E2_tau45_k1p0",
+      "family": "adaptive",
+      "signal": "E2",
+      "tau": 0.45,
+      "kappa": 1.0,
+      "diagnostic": false
+    },
+    {
+      "id": "adaptive_E2_tau45_k2p0",
+      "family": "adaptive",
+      "signal": "E2",
+      "tau": 0.45,
+      "kappa": 2.0,
+      "diagnostic": false
+    },
+    {
+      "id": "adaptive_E2_tau45_k4p0",
+      "family": "adaptive",
+      "signal": "E2",
+      "tau": 0.45,
+      "kappa": 4.0,
+      "diagnostic": false
+    },
+    {
+      "id": "adaptive_EWMA_tau15_k0p5",
+      "family": "adaptive",
+      "signal": "EWMA",
+      "tau": 0.15,
+      "kappa": 0.5,
+      "diagnostic": false
+    },
+    {
+      "id": "adaptive_EWMA_tau15_k1p0",
+      "family": "adaptive",
+      "signal": "EWMA",
+      "tau": 0.15,
+      "kappa": 1.0,
+      "diagnostic": false
+    },
+    {
+      "id": "adaptive_EWMA_tau15_k2p0",
+      "family": "adaptive",
+      "signal": "EWMA",
+      "tau": 0.15,
+      "kappa": 2.0,
+      "diagnostic": false
+    },
+    {
+      "id": "adaptive_EWMA_tau15_k4p0",
+      "family": "adaptive",
+      "signal": "EWMA",
+      "tau": 0.15,
+      "kappa": 4.0,
+      "diagnostic": false
+    },
+    {
+      "id": "adaptive_EWMA_tau25_k0p5",
+      "family": "adaptive",
+      "signal": "EWMA",
+      "tau": 0.25,
+      "kappa": 0.5,
+      "diagnostic": false
+    },
+    {
+      "id": "adaptive_EWMA_tau25_k1p0",
+      "family": "adaptive",
+      "signal": "EWMA",
+      "tau": 0.25,
+      "kappa": 1.0,
+      "diagnostic": false
+    },
+    {
+      "id": "adaptive_EWMA_tau25_k2p0",
+      "family": "adaptive",
+      "signal": "EWMA",
+      "tau": 0.25,
+      "kappa": 2.0,
+      "diagnostic": false
+    },
+    {
+      "id": "adaptive_EWMA_tau25_k4p0",
+      "family": "adaptive",
+      "signal": "EWMA",
+      "tau": 0.25,
+      "kappa": 4.0,
+      "diagnostic": false
+    },
+    {
+      "id": "adaptive_EWMA_tau35_k0p5",
+      "family": "adaptive",
+      "signal": "EWMA",
+      "tau": 0.35,
+      "kappa": 0.5,
+      "diagnostic": false
+    },
+    {
+      "id": "adaptive_EWMA_tau35_k1p0",
+      "family": "adaptive",
+      "signal": "EWMA",
+      "tau": 0.35,
+      "kappa": 1.0,
+      "diagnostic": false
+    },
+    {
+      "id": "adaptive_EWMA_tau35_k2p0",
+      "family": "adaptive",
+      "signal": "EWMA",
+      "tau": 0.35,
+      "kappa": 2.0,
+      "diagnostic": false
+    },
+    {
+      "id": "adaptive_EWMA_tau35_k4p0",
+      "family": "adaptive",
+      "signal": "EWMA",
+      "tau": 0.35,
+      "kappa": 4.0,
+      "diagnostic": false
+    },
+    {
+      "id": "adaptive_EWMA_tau45_k0p5",
+      "family": "adaptive",
+      "signal": "EWMA",
+      "tau": 0.45,
+      "kappa": 0.5,
+      "diagnostic": false
+    },
+    {
+      "id": "adaptive_EWMA_tau45_k1p0",
+      "family": "adaptive",
+      "signal": "EWMA",
+      "tau": 0.45,
+      "kappa": 1.0,
+      "diagnostic": false
+    },
+    {
+      "id": "adaptive_EWMA_tau45_k2p0",
+      "family": "adaptive",
+      "signal": "EWMA",
+      "tau": 0.45,
+      "kappa": 2.0,
+      "diagnostic": false
+    },
+    {
+      "id": "adaptive_EWMA_tau45_k4p0",
+      "family": "adaptive",
+      "signal": "EWMA",
+      "tau": 0.45,
+      "kappa": 4.0,
+      "diagnostic": false
+    },
+    {
+      "id": "adaptive_LCB_tau15_k0p5",
+      "family": "adaptive",
+      "signal": "LCB",
+      "tau": 0.15,
+      "kappa": 0.5,
+      "diagnostic": false
+    },
+    {
+      "id": "adaptive_LCB_tau15_k1p0",
+      "family": "adaptive",
+      "signal": "LCB",
+      "tau": 0.15,
+      "kappa": 1.0,
+      "diagnostic": false
+    },
+    {
+      "id": "adaptive_LCB_tau15_k2p0",
+      "family": "adaptive",
+      "signal": "LCB",
+      "tau": 0.15,
+      "kappa": 2.0,
+      "diagnostic": false
+    },
+    {
+      "id": "adaptive_LCB_tau15_k4p0",
+      "family": "adaptive",
+      "signal": "LCB",
+      "tau": 0.15,
+      "kappa": 4.0,
+      "diagnostic": false
+    },
+    {
+      "id": "adaptive_LCB_tau25_k0p5",
+      "family": "adaptive",
+      "signal": "LCB",
+      "tau": 0.25,
+      "kappa": 0.5,
+      "diagnostic": false
+    },
+    {
+      "id": "adaptive_LCB_tau25_k1p0",
+      "family": "adaptive",
+      "signal": "LCB",
+      "tau": 0.25,
+      "kappa": 1.0,
+      "diagnostic": false
+    },
+    {
+      "id": "adaptive_LCB_tau25_k2p0",
+      "family": "adaptive",
+      "signal": "LCB",
+      "tau": 0.25,
+      "kappa": 2.0,
+      "diagnostic": false
+    },
+    {
+      "id": "adaptive_LCB_tau25_k4p0",
+      "family": "adaptive",
+      "signal": "LCB",
+      "tau": 0.25,
+      "kappa": 4.0,
+      "diagnostic": false
+    },
+    {
+      "id": "adaptive_LCB_tau35_k0p5",
+      "family": "adaptive",
+      "signal": "LCB",
+      "tau": 0.35,
+      "kappa": 0.5,
+      "diagnostic": false
+    },
+    {
+      "id": "adaptive_LCB_tau35_k1p0",
+      "family": "adaptive",
+      "signal": "LCB",
+      "tau": 0.35,
+      "kappa": 1.0,
+      "diagnostic": false
+    },
+    {
+      "id": "adaptive_LCB_tau35_k2p0",
+      "family": "adaptive",
+      "signal": "LCB",
+      "tau": 0.35,
+      "kappa": 2.0,
+      "diagnostic": false
+    },
+    {
+      "id": "adaptive_LCB_tau35_k4p0",
+      "family": "adaptive",
+      "signal": "LCB",
+      "tau": 0.35,
+      "kappa": 4.0,
+      "diagnostic": false
+    },
+    {
+      "id": "adaptive_LCB_tau45_k0p5",
+      "family": "adaptive",
+      "signal": "LCB",
+      "tau": 0.45,
+      "kappa": 0.5,
+      "diagnostic": false
+    },
+    {
+      "id": "adaptive_LCB_tau45_k1p0",
+      "family": "adaptive",
+      "signal": "LCB",
+      "tau": 0.45,
+      "kappa": 1.0,
+      "diagnostic": false
+    },
+    {
+      "id": "adaptive_LCB_tau45_k2p0",
+      "family": "adaptive",
+      "signal": "LCB",
+      "tau": 0.45,
+      "kappa": 2.0,
+      "diagnostic": false
+    },
+    {
+      "id": "adaptive_LCB_tau45_k4p0",
+      "family": "adaptive",
+      "signal": "LCB",
+      "tau": 0.45,
+      "kappa": 4.0,
+      "diagnostic": false
+    },
+    {
+      "id": "oracle_O1",
+      "family": "oracle",
+      "signal": "O1",
+      "diagnostic": true,
+      "selected_adaptive_parameters": true
+    },
+    {
+      "id": "oracle_O2",
+      "family": "oracle",
+      "signal": "O2",
+      "diagnostic": true,
+      "selected_adaptive_parameters": true
+    }
+  ],
+  "configuration_sha256": "49adbee4a07853a30313e13cea083863e2014abf30c22299c1ca377eac9e82d3"
+}

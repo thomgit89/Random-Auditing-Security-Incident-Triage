@@ -1,0 +1,1434 @@
+{
+  "primary": {
+    "P1_adaptive_noninferiority_fixed100": {
+      "estimate": -0.007692307692307693,
+      "lower": -0.007692307692307693,
+      "upper": -0.007692307692307693,
+      "SE": 0.0,
+      "df": 4,
+      "n": 5,
+      "positive_streams": 0,
+      "stream_differences": [
+        -0.007692307692307693,
+        -0.007692307692307693,
+        -0.007692307692307693,
+        -0.007692307692307693,
+        -0.007692307692307693
+      ],
+      "a": "adaptive_EWMA_tau35_k2p0",
+      "b": "fixed_100",
+      "margin": 0.01,
+      "conclusion": "established"
+    },
+    "P2_adaptive_superiority_decay": {
+      "estimate": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "SE": 0.0,
+      "df": 4,
+      "n": 5,
+      "positive_streams": 0,
+      "stream_differences": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "a": "adaptive_EWMA_tau35_k2p0",
+      "b": "decay_linear_a50_T06",
+      "margin": 0.0,
+      "conclusion": "not established"
+    },
+    "secondary_adaptive_superiority_fixed100": {
+      "estimate": -0.007692307692307693,
+      "lower": -0.007692307692307693,
+      "upper": -0.007692307692307693,
+      "SE": 0.0,
+      "df": 4,
+      "n": 5,
+      "positive_streams": 0,
+      "stream_differences": [
+        -0.007692307692307693,
+        -0.007692307692307693,
+        -0.007692307692307693,
+        -0.007692307692307693,
+        -0.007692307692307693
+      ],
+      "a": "adaptive_EWMA_tau35_k2p0",
+      "b": "fixed_100",
+      "margin": 0.0,
+      "conclusion": "not established"
+    }
+  },
+  "S1": {
+    "frontier": [
+      {
+        "arm": "fixed_000",
+        "true_recall_normalized": 0.5,
+        "yield_immediate": 0.5,
+        "AUROC": 0.5483058608058607
+      },
+      {
+        "arm": "fixed_010",
+        "true_recall_normalized": 0.5,
+        "yield_immediate": 0.5,
+        "AUROC": 0.5483058608058607
+      },
+      {
+        "arm": "fixed_020",
+        "true_recall_normalized": 0.5,
+        "yield_immediate": 0.5,
+        "AUROC": 0.5483058608058607
+      },
+      {
+        "arm": "fixed_040",
+        "true_recall_normalized": 0.5,
+        "yield_immediate": 0.5,
+        "AUROC": 0.5483058608058607
+      },
+      {
+        "arm": "fixed_100",
+        "true_recall_normalized": 0.5076923076923077,
+        "yield_immediate": 0.33076923076923076,
+        "AUROC": 0.5360233516483516
+      },
+      {
+        "arm": "decay_linear_a50_T06",
+        "true_recall_normalized": 0.5,
+        "yield_immediate": 0.5,
+        "AUROC": 0.5483058608058607
+      },
+      {
+        "arm": "adaptive_EWMA_tau35_k2p0",
+        "true_recall_normalized": 0.5,
+        "yield_immediate": 0.5,
+        "AUROC": 0.5483058608058607
+      }
+    ],
+    "oracle_diagnostics": [
+      {
+        "arm": "oracle_O1",
+        "diagnostic": true,
+        "true_recall_normalized": 0.5,
+        "yield_immediate": 0.5,
+        "AUROC": 0.5483058608058607
+      },
+      {
+        "arm": "oracle_O2",
+        "diagnostic": true,
+        "true_recall_normalized": 0.5,
+        "yield_immediate": 0.5,
+        "AUROC": 0.5483058608058607
+      }
+    ],
+    "differences": {
+      "fixed_100": {
+        "yield_immediate": {
+          "estimate": 0.16923076923076924,
+          "lower": 0.16923076923076924,
+          "upper": 0.16923076923076924,
+          "SE": 0.0,
+          "df": 4,
+          "n": 5,
+          "positive_streams": 5,
+          "stream_differences": [
+            0.16923076923076924,
+            0.16923076923076924,
+            0.16923076923076924,
+            0.16923076923076924,
+            0.16923076923076924
+          ]
+        },
+        "AUROC": {
+          "estimate": 0.012282509157509143,
+          "lower": 0.012282509157509143,
+          "upper": 0.012282509157509143,
+          "SE": 0.0,
+          "df": 4,
+          "n": 5,
+          "positive_streams": 5,
+          "stream_differences": [
+            0.012282509157509143,
+            0.012282509157509143,
+            0.012282509157509143,
+            0.012282509157509143,
+            0.012282509157509143
+          ]
+        },
+        "true_recall_normalized": {
+          "estimate": -0.007692307692307693,
+          "lower": -0.007692307692307693,
+          "upper": -0.007692307692307693,
+          "SE": 0.0,
+          "df": 4,
+          "n": 5,
+          "positive_streams": 0,
+          "stream_differences": [
+            -0.007692307692307693,
+            -0.007692307692307693,
+            -0.007692307692307693,
+            -0.007692307692307693,
+            -0.007692307692307693
+          ]
+        }
+      },
+      "decay_linear_a50_T06": {
+        "yield_immediate": {
+          "estimate": 0.0,
+          "lower": 0.0,
+          "upper": 0.0,
+          "SE": 0.0,
+          "df": 4,
+          "n": 5,
+          "positive_streams": 0,
+          "stream_differences": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "AUROC": {
+          "estimate": 0.0,
+          "lower": 0.0,
+          "upper": 0.0,
+          "SE": 0.0,
+          "df": 4,
+          "n": 5,
+          "positive_streams": 0,
+          "stream_differences": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "true_recall_normalized": {
+          "estimate": 0.0,
+          "lower": 0.0,
+          "upper": 0.0,
+          "SE": 0.0,
+          "df": 4,
+          "n": 5,
+          "positive_streams": 0,
+          "stream_differences": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "regret": {
+      "vs_fixed100": {
+        "0": 0.007692307692307665,
+        "1": 0.007692307692307665,
+        "2": 0.007692307692307665,
+        "3": 0.007692307692307665,
+        "4": 0.007692307692307665
+      },
+      "vs_hindsight": {
+        "0": 0.007692307692307665,
+        "1": 0.007692307692307665,
+        "2": 0.007692307692307665,
+        "3": 0.007692307692307665,
+        "4": 0.007692307692307665
+      },
+      "hindsight_fixed_by_stream": {
+        "0": {
+          "config_id": "fixed_100",
+          "J": 0.5076923076923077
+        },
+        "1": {
+          "config_id": "fixed_100",
+          "J": 0.5076923076923077
+        },
+        "2": {
+          "config_id": "fixed_100",
+          "J": 0.5076923076923077
+        },
+        "3": {
+          "config_id": "fixed_100",
+          "J": 0.5076923076923077
+        },
+        "4": {
+          "config_id": "fixed_100",
+          "J": 0.5076923076923077
+        }
+      }
+    }
+  },
+  "S2": {
+    "short": {
+      "by_stream": {
+        "0": 0.0,
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0
+      },
+      "overall": 0.0
+    },
+    "expanded": {
+      "by_stream": {
+        "0": 0.0,
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0
+      },
+      "overall": 0.0
+    },
+    "expanded_minus_short": 0.0
+  },
+  "S3": {
+    "C1_C4": {
+      "SGD_original": {
+        "short": {
+          "C1": {
+            "estimate": 0.23076923076923078,
+            "lower": 0.23076923076923078,
+            "upper": 0.23076923076923078,
+            "SE": 0.0,
+            "df": 4,
+            "n": 5,
+            "positive_streams": 5,
+            "stream_differences": [
+              0.23076923076923078,
+              0.23076923076923078,
+              0.23076923076923078,
+              0.23076923076923078,
+              0.23076923076923078
+            ]
+          },
+          "C4": {
+            "estimate": 0.19230769230769232,
+            "lower": 0.19230769230769232,
+            "upper": 0.19230769230769232,
+            "SE": 0.0,
+            "df": 4,
+            "n": 5,
+            "positive_streams": 5,
+            "stream_differences": [
+              0.19230769230769232,
+              0.19230769230769232,
+              0.19230769230769232,
+              0.19230769230769232,
+              0.19230769230769232
+            ]
+          }
+        },
+        "expanded": {
+          "C1": {
+            "estimate": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "SE": 0.0,
+            "df": 4,
+            "n": 5,
+            "positive_streams": 0,
+            "stream_differences": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "C4": {
+            "estimate": 0.053846153846153856,
+            "lower": 0.05384615384615385,
+            "upper": 0.05384615384615386,
+            "SE": 3.469446951953614e-18,
+            "df": 4,
+            "n": 5,
+            "positive_streams": 5,
+            "stream_differences": [
+              0.05384615384615385,
+              0.05384615384615385,
+              0.05384615384615385,
+              0.05384615384615385,
+              0.05384615384615385
+            ]
+          }
+        }
+      },
+      "SGD_regularized": {
+        "short": {
+          "C1": {
+            "estimate": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "SE": 0.0,
+            "df": 4,
+            "n": 5,
+            "positive_streams": 0,
+            "stream_differences": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "C4": {
+            "estimate": 0.17692307692307693,
+            "lower": 0.17692307692307693,
+            "upper": 0.17692307692307693,
+            "SE": 0.0,
+            "df": 4,
+            "n": 5,
+            "positive_streams": 5,
+            "stream_differences": [
+              0.17692307692307693,
+              0.17692307692307693,
+              0.17692307692307693,
+              0.17692307692307693,
+              0.17692307692307693
+            ]
+          }
+        },
+        "expanded": {
+          "C1": {
+            "estimate": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "SE": 0.0,
+            "df": 4,
+            "n": 5,
+            "positive_streams": 0,
+            "stream_differences": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "C4": {
+            "estimate": 0.1,
+            "lower": 0.1,
+            "upper": 0.1,
+            "SE": 0.0,
+            "df": 4,
+            "n": 5,
+            "positive_streams": 5,
+            "stream_differences": [
+              0.1,
+              0.1,
+              0.1,
+              0.1,
+              0.1
+            ]
+          }
+        }
+      },
+      "MultinomialNB": {
+        "short": {
+          "C1": {
+            "estimate": 0.23076923076923078,
+            "lower": 0.23076923076923078,
+            "upper": 0.23076923076923078,
+            "SE": 0.0,
+            "df": 4,
+            "n": 5,
+            "positive_streams": 5,
+            "stream_differences": [
+              0.23076923076923078,
+              0.23076923076923078,
+              0.23076923076923078,
+              0.23076923076923078,
+              0.23076923076923078
+            ]
+          },
+          "C4": {
+            "estimate": 0.12307692307692308,
+            "lower": 0.12307692307692308,
+            "upper": 0.12307692307692308,
+            "SE": 0.0,
+            "df": 4,
+            "n": 5,
+            "positive_streams": 5,
+            "stream_differences": [
+              0.12307692307692308,
+              0.12307692307692308,
+              0.12307692307692308,
+              0.12307692307692308,
+              0.12307692307692308
+            ]
+          }
+        },
+        "expanded": {
+          "C1": {
+            "estimate": 0.23076923076923078,
+            "lower": 0.23076923076923078,
+            "upper": 0.23076923076923078,
+            "SE": 0.0,
+            "df": 4,
+            "n": 5,
+            "positive_streams": 5,
+            "stream_differences": [
+              0.23076923076923078,
+              0.23076923076923078,
+              0.23076923076923078,
+              0.23076923076923078,
+              0.23076923076923078
+            ]
+          },
+          "C4": {
+            "estimate": 0.10769230769230771,
+            "lower": 0.1076923076923077,
+            "upper": 0.10769230769230773,
+            "SE": 6.938893903907228e-18,
+            "df": 4,
+            "n": 5,
+            "positive_streams": 5,
+            "stream_differences": [
+              0.1076923076923077,
+              0.1076923076923077,
+              0.1076923076923077,
+              0.1076923076923077,
+              0.1076923076923077
+            ]
+          }
+        }
+      }
+    },
+    "C5_max_abs": {
+      "SGD_original": {
+        "true_recall_normalized": 0.0,
+        "true_recall_raw": 0.0,
+        "AUROC": 0.0,
+        "AP": 0.0,
+        "precision_at_k": 0.0
+      },
+      "SGD_regularized": {
+        "true_recall_normalized": 0.0,
+        "true_recall_raw": 0.0,
+        "AUROC": 0.0,
+        "AP": 0.0,
+        "precision_at_k": 0.0
+      },
+      "MultinomialNB": {
+        "true_recall_normalized": 0.0,
+        "true_recall_raw": 0.0,
+        "AUROC": 0.0,
+        "AP": 0.0,
+        "precision_at_k": 0.0
+      }
+    }
+  },
+  "S4": {
+    "monitoring": {
+      "fixed_010": {
+        "E2": {
+          "bias": 0.7152777777777779,
+          "MAE": 0.7152777777777779,
+          "n": 600,
+          "by_stream": {
+            "0": {
+              "bias": 0.7152777777777779,
+              "MAE": 0.7152777777777779,
+              "n": 120
+            },
+            "1": {
+              "bias": 0.7152777777777779,
+              "MAE": 0.7152777777777779,
+              "n": 120
+            },
+            "2": {
+              "bias": 0.7152777777777779,
+              "MAE": 0.7152777777777779,
+              "n": 120
+            },
+            "3": {
+              "bias": 0.7152777777777779,
+              "MAE": 0.7152777777777779,
+              "n": 120
+            },
+            "4": {
+              "bias": 0.7152777777777779,
+              "MAE": 0.7152777777777779,
+              "n": 120
+            }
+          },
+          "coverage90": 0.0,
+          "coverage90_by_stream": {
+            "0": 0.0,
+            "1": 0.0,
+            "2": 0.0,
+            "3": 0.0,
+            "4": 0.0
+          },
+          "phase1_bias_le_002": false,
+          "phase1_coverage_ge_080": false
+        },
+        "E0": {
+          "bias": 0.7152777777777779,
+          "MAE": 0.7152777777777779,
+          "n": 600,
+          "by_stream": {
+            "0": {
+              "bias": 0.7152777777777779,
+              "MAE": 0.7152777777777779,
+              "n": 120
+            },
+            "1": {
+              "bias": 0.7152777777777779,
+              "MAE": 0.7152777777777779,
+              "n": 120
+            },
+            "2": {
+              "bias": 0.7152777777777779,
+              "MAE": 0.7152777777777779,
+              "n": 120
+            },
+            "3": {
+              "bias": 0.7152777777777779,
+              "MAE": 0.7152777777777779,
+              "n": 120
+            },
+            "4": {
+              "bias": 0.7152777777777779,
+              "MAE": 0.7152777777777779,
+              "n": 120
+            }
+          }
+        },
+        "reviewed_minus_population_TPR": 0.5909090909090909
+      },
+      "fixed_020": {
+        "E2": {
+          "bias": 0.7152777777777779,
+          "MAE": 0.7152777777777779,
+          "n": 600,
+          "by_stream": {
+            "0": {
+              "bias": 0.7152777777777779,
+              "MAE": 0.7152777777777779,
+              "n": 120
+            },
+            "1": {
+              "bias": 0.7152777777777779,
+              "MAE": 0.7152777777777779,
+              "n": 120
+            },
+            "2": {
+              "bias": 0.7152777777777779,
+              "MAE": 0.7152777777777779,
+              "n": 120
+            },
+            "3": {
+              "bias": 0.7152777777777779,
+              "MAE": 0.7152777777777779,
+              "n": 120
+            },
+            "4": {
+              "bias": 0.7152777777777779,
+              "MAE": 0.7152777777777779,
+              "n": 120
+            }
+          },
+          "coverage90": 0.0,
+          "coverage90_by_stream": {
+            "0": 0.0,
+            "1": 0.0,
+            "2": 0.0,
+            "3": 0.0,
+            "4": 0.0
+          },
+          "phase1_bias_le_002": false,
+          "phase1_coverage_ge_080": false
+        },
+        "E0": {
+          "bias": 0.7152777777777779,
+          "MAE": 0.7152777777777779,
+          "n": 600,
+          "by_stream": {
+            "0": {
+              "bias": 0.7152777777777779,
+              "MAE": 0.7152777777777779,
+              "n": 120
+            },
+            "1": {
+              "bias": 0.7152777777777779,
+              "MAE": 0.7152777777777779,
+              "n": 120
+            },
+            "2": {
+              "bias": 0.7152777777777779,
+              "MAE": 0.7152777777777779,
+              "n": 120
+            },
+            "3": {
+              "bias": 0.7152777777777779,
+              "MAE": 0.7152777777777779,
+              "n": 120
+            },
+            "4": {
+              "bias": 0.7152777777777779,
+              "MAE": 0.7152777777777779,
+              "n": 120
+            }
+          }
+        },
+        "reviewed_minus_population_TPR": 0.5909090909090909
+      },
+      "fixed_040": {
+        "E2": {
+          "bias": 0.7152777777777779,
+          "MAE": 0.7152777777777779,
+          "n": 600,
+          "by_stream": {
+            "0": {
+              "bias": 0.7152777777777779,
+              "MAE": 0.7152777777777779,
+              "n": 120
+            },
+            "1": {
+              "bias": 0.7152777777777779,
+              "MAE": 0.7152777777777779,
+              "n": 120
+            },
+            "2": {
+              "bias": 0.7152777777777779,
+              "MAE": 0.7152777777777779,
+              "n": 120
+            },
+            "3": {
+              "bias": 0.7152777777777779,
+              "MAE": 0.7152777777777779,
+              "n": 120
+            },
+            "4": {
+              "bias": 0.7152777777777779,
+              "MAE": 0.7152777777777779,
+              "n": 120
+            }
+          },
+          "coverage90": 0.0,
+          "coverage90_by_stream": {
+            "0": 0.0,
+            "1": 0.0,
+            "2": 0.0,
+            "3": 0.0,
+            "4": 0.0
+          },
+          "phase1_bias_le_002": false,
+          "phase1_coverage_ge_080": false
+        },
+        "E0": {
+          "bias": 0.7152777777777779,
+          "MAE": 0.7152777777777779,
+          "n": 600,
+          "by_stream": {
+            "0": {
+              "bias": 0.7152777777777779,
+              "MAE": 0.7152777777777779,
+              "n": 120
+            },
+            "1": {
+              "bias": 0.7152777777777779,
+              "MAE": 0.7152777777777779,
+              "n": 120
+            },
+            "2": {
+              "bias": 0.7152777777777779,
+              "MAE": 0.7152777777777779,
+              "n": 120
+            },
+            "3": {
+              "bias": 0.7152777777777779,
+              "MAE": 0.7152777777777779,
+              "n": 120
+            },
+            "4": {
+              "bias": 0.7152777777777779,
+              "MAE": 0.7152777777777779,
+              "n": 120
+            }
+          }
+        },
+        "reviewed_minus_population_TPR": 0.5909090909090909
+      },
+      "adaptive_EWMA_tau35_k2p0": {
+        "E2": {
+          "bias": 0.7152777777777779,
+          "MAE": 0.7152777777777779,
+          "n": 600,
+          "by_stream": {
+            "0": {
+              "bias": 0.7152777777777779,
+              "MAE": 0.7152777777777779,
+              "n": 120
+            },
+            "1": {
+              "bias": 0.7152777777777779,
+              "MAE": 0.7152777777777779,
+              "n": 120
+            },
+            "2": {
+              "bias": 0.7152777777777779,
+              "MAE": 0.7152777777777779,
+              "n": 120
+            },
+            "3": {
+              "bias": 0.7152777777777779,
+              "MAE": 0.7152777777777779,
+              "n": 120
+            },
+            "4": {
+              "bias": 0.7152777777777779,
+              "MAE": 0.7152777777777779,
+              "n": 120
+            }
+          },
+          "coverage90": 0.0,
+          "coverage90_by_stream": {
+            "0": 0.0,
+            "1": 0.0,
+            "2": 0.0,
+            "3": 0.0,
+            "4": 0.0
+          },
+          "phase1_bias_le_002": false,
+          "phase1_coverage_ge_080": false
+        },
+        "E0": {
+          "bias": 0.7152777777777779,
+          "MAE": 0.7152777777777779,
+          "n": 600,
+          "by_stream": {
+            "0": {
+              "bias": 0.7152777777777779,
+              "MAE": 0.7152777777777779,
+              "n": 120
+            },
+            "1": {
+              "bias": 0.7152777777777779,
+              "MAE": 0.7152777777777779,
+              "n": 120
+            },
+            "2": {
+              "bias": 0.7152777777777779,
+              "MAE": 0.7152777777777779,
+              "n": 120
+            },
+            "3": {
+              "bias": 0.7152777777777779,
+              "MAE": 0.7152777777777779,
+              "n": 120
+            },
+            "4": {
+              "bias": 0.7152777777777779,
+              "MAE": 0.7152777777777779,
+              "n": 120
+            }
+          }
+        },
+        "reviewed_minus_population_TPR": 0.5909090909090909
+      }
+    },
+    "H1_priority_vs_random": {
+      "fixed_000": 0.5,
+      "fixed_100": -0.03682170542635658
+    }
+  },
+  "drift": {
+    "threshold": -0.03,
+    "indicator": {
+      "0|expanded": {
+        "AUROC_change": 0.0,
+        "drift_present": false
+      },
+      "0|short": {
+        "AUROC_change": 0.0,
+        "drift_present": false
+      },
+      "1|expanded": {
+        "AUROC_change": 0.0,
+        "drift_present": false
+      },
+      "1|short": {
+        "AUROC_change": 0.0,
+        "drift_present": false
+      },
+      "2|expanded": {
+        "AUROC_change": 0.0,
+        "drift_present": false
+      },
+      "2|short": {
+        "AUROC_change": 0.0,
+        "drift_present": false
+      },
+      "3|expanded": {
+        "AUROC_change": 0.0,
+        "drift_present": false
+      },
+      "3|short": {
+        "AUROC_change": 0.0,
+        "drift_present": false
+      },
+      "4|expanded": {
+        "AUROC_change": 0.0,
+        "drift_present": false
+      },
+      "4|short": {
+        "AUROC_change": 0.0,
+        "drift_present": false
+      }
+    },
+    "contrasts": {
+      "decay_linear_a50_T06": {
+        "early": {
+          "estimate": 0.0,
+          "lower": 0.0,
+          "upper": 0.0,
+          "SE": 0.0,
+          "df": 4,
+          "n": 5,
+          "positive_streams": 0,
+          "stream_differences": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "late": {
+          "estimate": 0.0,
+          "lower": 0.0,
+          "upper": 0.0,
+          "SE": 0.0,
+          "df": 4,
+          "n": 5,
+          "positive_streams": 0,
+          "stream_differences": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "early_drift_present_mean": null,
+        "late_drift_present_mean": null
+      },
+      "fixed_100": {
+        "early": {
+          "estimate": -0.016666666666666666,
+          "lower": -0.016666666666666666,
+          "upper": -0.016666666666666666,
+          "SE": 0.0,
+          "df": 4,
+          "n": 5,
+          "positive_streams": 0,
+          "stream_differences": [
+            -0.016666666666666666,
+            -0.016666666666666666,
+            -0.016666666666666666,
+            -0.016666666666666666,
+            -0.016666666666666666
+          ]
+        },
+        "late": {
+          "estimate": 0.0,
+          "lower": 0.0,
+          "upper": 0.0,
+          "SE": 0.0,
+          "df": 4,
+          "n": 5,
+          "positive_streams": 0,
+          "stream_differences": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "early_drift_present_mean": null,
+        "late_drift_present_mean": null
+      }
+    },
+    "late_mean_audit_share": {
+      "adaptive_EWMA_tau35_k2p0": 0.15,
+      "decay_linear_a50_T06": 0.09999999999999998
+    },
+    "cumulative_NR_loss": {
+      "fixed_100": {
+        "0": 0.1,
+        "1": 0.1,
+        "2": 0.1,
+        "3": 0.1,
+        "4": 0.1
+      },
+      "hindsight": {
+        "0": 0.09999999999999964,
+        "1": 0.09999999999999964,
+        "2": 0.09999999999999964,
+        "3": 0.09999999999999964,
+        "4": 0.09999999999999964
+      }
+    },
+    "recovery_time": "not estimated; gradual drift with no onset"
+  },
+  "sensitivity": {
+    "stream3_excludes_June13": {
+      "P1": {
+        "estimate": -0.004487179487179488,
+        "lower": -0.01338604200383908,
+        "upper": 0.0044116830294801046,
+        "SE": 0.0032051282051282046,
+        "df": 4,
+        "n": 5,
+        "positive_streams": 1,
+        "stream_differences": [
+          -0.007692307692307693,
+          -0.007692307692307693,
+          -0.007692307692307693,
+          0.008333333333333333,
+          -0.007692307692307693
+        ],
+        "a": "adaptive_EWMA_tau35_k2p0",
+        "b": "fixed_100",
+        "margin": 0.01,
+        "conclusion": "not established"
+      },
+      "P2": {
+        "estimate": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "SE": 0.0,
+        "df": 4,
+        "n": 5,
+        "positive_streams": 0,
+        "stream_differences": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "a": "adaptive_EWMA_tau35_k2p0",
+        "b": "decay_linear_a50_T06",
+        "margin": 0.0,
+        "conclusion": "not established"
+      }
+    },
+    "stream3_exclusion_applied_rows": 840,
+    "stream3_exclusion_S1": {
+      "frontier": [
+        {
+          "arm": "fixed_000",
+          "true_recall_normalized": 0.5,
+          "AUROC": 0.5485723586309523,
+          "yield_immediate": 0.5
+        },
+        {
+          "arm": "fixed_010",
+          "true_recall_normalized": 0.5,
+          "AUROC": 0.5485723586309523,
+          "yield_immediate": 0.5
+        },
+        {
+          "arm": "fixed_020",
+          "true_recall_normalized": 0.5,
+          "AUROC": 0.5485723586309523,
+          "yield_immediate": 0.5
+        },
+        {
+          "arm": "fixed_040",
+          "true_recall_normalized": 0.5,
+          "AUROC": 0.5485723586309523,
+          "yield_immediate": 0.5
+        },
+        {
+          "arm": "fixed_100",
+          "true_recall_normalized": 0.5046875,
+          "AUROC": 0.5359351748511905,
+          "yield_immediate": 0.3296875
+        },
+        {
+          "arm": "decay_linear_a50_T06",
+          "true_recall_normalized": 0.5,
+          "AUROC": 0.5485723586309523,
+          "yield_immediate": 0.5
+        },
+        {
+          "arm": "adaptive_EWMA_tau35_k2p0",
+          "true_recall_normalized": 0.5,
+          "AUROC": 0.5485723586309523,
+          "yield_immediate": 0.5
+        }
+      ],
+      "adaptive_comparisons": {
+        "fixed_100": {
+          "true_recall_normalized": {
+            "estimate": -0.004487179487179488,
+            "lower": -0.01338604200383908,
+            "upper": 0.0044116830294801046,
+            "SE": 0.0032051282051282046,
+            "df": 4,
+            "n": 5,
+            "positive_streams": 1,
+            "stream_differences": [
+              -0.007692307692307693,
+              -0.007692307692307693,
+              -0.007692307692307693,
+              0.008333333333333333,
+              -0.007692307692307693
+            ]
+          },
+          "AUROC": {
+            "estimate": 0.01266082875457874,
+            "lower": 0.011610445161094456,
+            "upper": 0.013711212348063025,
+            "SE": 0.0003783195970695971,
+            "df": 4,
+            "n": 5,
+            "positive_streams": 5,
+            "stream_differences": [
+              0.012282509157509143,
+              0.012282509157509143,
+              0.012282509157509143,
+              0.014174107142857129,
+              0.012282509157509143
+            ]
+          },
+          "yield_immediate": {
+            "estimate": 0.1703846153846154,
+            "lower": 0.16718102487861797,
+            "upper": 0.17358820589061286,
+            "SE": 0.0011538461538461498,
+            "df": 4,
+            "n": 5,
+            "positive_streams": 5,
+            "stream_differences": [
+              0.16923076923076924,
+              0.16923076923076924,
+              0.16923076923076924,
+              0.175,
+              0.16923076923076924
+            ]
+          }
+        },
+        "decay_linear_a50_T06": {
+          "true_recall_normalized": {
+            "estimate": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "SE": 0.0,
+            "df": 4,
+            "n": 5,
+            "positive_streams": 0,
+            "stream_differences": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "AUROC": {
+            "estimate": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "SE": 0.0,
+            "df": 4,
+            "n": 5,
+            "positive_streams": 0,
+            "stream_differences": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "yield_immediate": {
+            "estimate": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "SE": 0.0,
+            "df": 4,
+            "n": 5,
+            "positive_streams": 0,
+            "stream_differences": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    "stream3_exclusion_S2": {
+      "short": 0.0,
+      "expanded": 0.0,
+      "expanded_minus_short": 0.0
+    },
+    "stream3_exclusion_S3": {
+      "SGD_original": {
+        "short": {
+          "C1": 0.234375,
+          "C4": 0.2015625
+        },
+        "expanded": {
+          "C1": 0.0,
+          "C4": 0.0578125
+        }
+      },
+      "SGD_regularized": {
+        "short": {
+          "C1": -0.015625,
+          "C4": 0.1703125
+        },
+        "expanded": {
+          "C1": 0.0,
+          "C4": 0.1078125
+        }
+      },
+      "MultinomialNB": {
+        "short": {
+          "C1": 0.234375,
+          "C4": 0.13125
+        },
+        "expanded": {
+          "C1": 0.234375,
+          "C4": 0.115625
+        }
+      }
+    },
+    "raw_recall_at_10pct_by_stream": {
+      "fixed_000": {
+        "0": 0.14102564102564102,
+        "1": 0.14102564102564102,
+        "2": 0.14102564102564102,
+        "3": 0.14102564102564102,
+        "4": 0.14102564102564102
+      },
+      "fixed_010": {
+        "0": 0.14102564102564102,
+        "1": 0.14102564102564102,
+        "2": 0.14102564102564102,
+        "3": 0.14102564102564102,
+        "4": 0.14102564102564102
+      },
+      "fixed_020": {
+        "0": 0.14102564102564102,
+        "1": 0.14102564102564102,
+        "2": 0.14102564102564102,
+        "3": 0.14102564102564102,
+        "4": 0.14102564102564102
+      },
+      "fixed_040": {
+        "0": 0.14102564102564102,
+        "1": 0.14102564102564102,
+        "2": 0.14102564102564102,
+        "3": 0.14102564102564102,
+        "4": 0.14102564102564102
+      },
+      "fixed_100": {
+        "0": 0.14487179487179486,
+        "1": 0.14487179487179486,
+        "2": 0.14487179487179486,
+        "3": 0.14487179487179486,
+        "4": 0.14487179487179486
+      },
+      "decay_linear_a50_T06": {
+        "0": 0.14102564102564102,
+        "1": 0.14102564102564102,
+        "2": 0.14102564102564102,
+        "3": 0.14102564102564102,
+        "4": 0.14102564102564102
+      },
+      "adaptive_EWMA_tau35_k2p0": {
+        "0": 0.14102564102564102,
+        "1": 0.14102564102564102,
+        "2": 0.14102564102564102,
+        "3": 0.14102564102564102,
+        "4": 0.14102564102564102
+      }
+    },
+    "per_history": {
+      "short": {
+        "P1": {
+          "estimate": 0.038461538461538464,
+          "lower": 0.038461538461538464,
+          "upper": 0.038461538461538464,
+          "SE": 0.0,
+          "df": 4,
+          "n": 5,
+          "positive_streams": 5,
+          "stream_differences": [
+            0.038461538461538464,
+            0.038461538461538464,
+            0.038461538461538464,
+            0.038461538461538464,
+            0.038461538461538464
+          ],
+          "a": "adaptive_EWMA_tau35_k2p0",
+          "b": "fixed_100",
+          "margin": 0.01,
+          "conclusion": "established"
+        },
+        "P2": {
+          "estimate": 0.0,
+          "lower": 0.0,
+          "upper": 0.0,
+          "SE": 0.0,
+          "df": 4,
+          "n": 5,
+          "positive_streams": 0,
+          "stream_differences": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "a": "adaptive_EWMA_tau35_k2p0",
+          "b": "decay_linear_a50_T06",
+          "margin": 0.0,
+          "conclusion": "not established"
+        }
+      },
+      "expanded": {
+        "P1": {
+          "estimate": -0.053846153846153856,
+          "lower": -0.05384615384615386,
+          "upper": -0.05384615384615385,
+          "SE": 3.469446951953614e-18,
+          "df": 4,
+          "n": 5,
+          "positive_streams": 0,
+          "stream_differences": [
+            -0.05384615384615385,
+            -0.05384615384615385,
+            -0.05384615384615385,
+            -0.05384615384615385,
+            -0.05384615384615385
+          ],
+          "a": "adaptive_EWMA_tau35_k2p0",
+          "b": "fixed_100",
+          "margin": 0.01,
+          "conclusion": "not established"
+        },
+        "P2": {
+          "estimate": 0.0,
+          "lower": 0.0,
+          "upper": 0.0,
+          "SE": 0.0,
+          "df": 4,
+          "n": 5,
+          "positive_streams": 0,
+          "stream_differences": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "a": "adaptive_EWMA_tau35_k2p0",
+          "b": "decay_linear_a50_T06",
+          "margin": 0.0,
+          "conclusion": "not established"
+        }
+      }
+    },
+    "leave_one_stream_out": {
+      "P1": {
+        "estimates": [
+          -0.007692307692307693,
+          -0.007692307692307693,
+          -0.007692307692307693,
+          -0.007692307692307693,
+          -0.007692307692307693
+        ],
+        "min": -0.007692307692307693,
+        "max": -0.007692307692307693
+      },
+      "P2": {
+        "estimates": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "min": 0.0,
+        "max": 0.0
+      }
+    },
+    "leave_one_day_out": {
+      "P1": {
+        "estimates": [
+          -0.008333333333333333,
+          -0.008333333333333333,
+          -0.004166666666666667,
+          -0.016666666666666666,
+          -0.020833333333333332,
+          0.016666666666666666,
+          -0.041666666666666664,
+          -0.05,
+          0.03333333333333333,
+          0.008333333333333333,
+          -0.05,
+          0.041666666666666664,
+          0.0
+        ],
+        "min": -0.05,
+        "max": 0.041666666666666664
+      },
+      "P2": {
+        "estimates": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "min": 0.0,
+        "max": 0.0
+      }
+    },
+    "circular_day_block_bootstrap_P1": {
+      "lower": -0.05615384615384615,
+      "upper": 0.039230769230769236,
+      "reps": 2000,
+      "block": 3,
+      "interpretation": "conditional within-stream day resampling; not the primary independent-stream interval"
+    },
+    "circular_day_block_bootstrap_P2": {
+      "lower": 0.0,
+      "upper": 0.0,
+      "reps": 2000,
+      "block": 3,
+      "interpretation": "conditional within-stream day resampling; not the primary independent-stream interval"
+    }
+  },
+  "variance_components": {
+    "stream": 0.0,
+    "day_within_stream": 0.0,
+    "seed": 0.0,
+    "history": 0.0
+  },
+  "decision_rule": "primary based only on 5 stream-level two-sided 95% t intervals, df=4"
+}

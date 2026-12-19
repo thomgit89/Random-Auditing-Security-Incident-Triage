@@ -1,0 +1,33 @@
+{
+  "total_evidence_rows": 9516837,
+  "hash_sampled_rows": 9516837,
+  "invalid_labels": 51340,
+  "invalid_timestamp": 0,
+  "within_chunk_label_conflicts": 0,
+  "required_columns": [
+    "OrgId",
+    "IncidentId",
+    "Timestamp",
+    "IncidentGrade"
+  ],
+  "feature_allowlist": [
+    "DetectorId",
+    "AlertTitle",
+    "Category",
+    "EntityType",
+    "EvidenceRole"
+  ],
+  "source_sha256": "3d6c286e1353236b3457a011a20cb9a8cec26a589ab685dab31dad261d47b8c3",
+  "sampling_method": "pandas hash_pandas_object on OrgId|IncidentId, modulus 1",
+  "missing_identifier_rows": 0,
+  "sampled_incidents_before_exclusion": 707108,
+  "inconsistent_grade_incidents": 0,
+  "eligible_sampled_incidents": 707108,
+  "n_weeks": 31,
+  "positive_incidents": 145586,
+  "class_prevalence": 0.20588934080791052,
+  "first_timestamp": "2023-11-20 16:32:22+00:00",
+  "last_timestamp": "2024-06-17 14:45:38+00:00",
+  "excluded_conflicted_incidents": 0,
+  "incident_file_sha256": "cb8ca709d1395e7d7761a952cc96f79dc869561dd2927f0c42336e1d47974d0e"
+}

@@ -1,0 +1,138 @@
+{
+  "dataset_filename": "GUIDE_Train.csv",
+  "dataset_source": "https://www.kaggle.com/datasets/Microsoft/microsoft-security-incident-prediction",
+  "incident_hash_modulo": 12,
+  "csv_chunksize": 90000,
+  "minimum_incidents": 1500,
+  "review_fraction": 0.08,
+  "audit_fraction_of_review": 0.2,
+  "evaluation_fraction": 0.1,
+  "delays_in_replay_periods": [
+    0,
+    1,
+    3
+  ],
+  "seeds": [
+    11,
+    23,
+    47
+  ],
+  "n_hash_features": 32768,
+  "max_inverse_propensity_weight": 20.0,
+  "bootstrap_repetitions": 2000,
+  "time_block_bootstrap_lengths": [
+    2,
+    3,
+    4
+  ],
+  "strict_incident_label_consistency": true,
+  "scenario": "observed_chronology_only",
+  "label_mapping": {
+    "TruePositive": 1,
+    "FalsePositive": 0,
+    "BenignPositive": 0
+  },
+  "available_feature_columns": [
+    "DetectorId",
+    "AlertTitle",
+    "Category",
+    "EntityType",
+    "EvidenceRole"
+  ],
+  "never_use_as_predictors": [
+    "IncidentGrade",
+    "Id",
+    "OrgId",
+    "IncidentId",
+    "AlertId",
+    "Timestamp",
+    "ActionGrouped",
+    "ActionGranular",
+    "LastVerdict",
+    "SuspicionLevel",
+    "ThreatFamily",
+    "Usage",
+    "MitreTechniques",
+    "IpAddress",
+    "AccountSid",
+    "DeviceId",
+    "ResourceIdName",
+    "RegistryKey",
+    "FileName",
+    "EmailClusterId",
+    "Sha256"
+  ],
+  "arms": [
+    {
+      "name": "random_naive",
+      "selection": "random",
+      "update": "naive"
+    },
+    {
+      "name": "priority_naive",
+      "selection": "priority",
+      "update": "naive"
+    },
+    {
+      "name": "priority_audit_naive",
+      "selection": "priority_audit",
+      "update": "naive"
+    },
+    {
+      "name": "priority_audit_ipw",
+      "selection": "priority_audit",
+      "update": "ipw"
+    },
+    {
+      "name": "uncertainty_naive",
+      "selection": "uncertainty",
+      "update": "naive"
+    },
+    {
+      "name": "uncertainty_audit_naive",
+      "selection": "uncertainty_audit",
+      "update": "naive"
+    },
+    {
+      "name": "frozen_priority",
+      "selection": "priority",
+      "update": "frozen"
+    }
+  ],
+  "temporal_protocol": {
+    "amendment_date": "2026-10-27",
+    "status": "EXPLORATORY_POST_INGESTION_PROTOCOL_AMENDMENT",
+    "rationale": "Original fractional-week warmup/development was insufficient. UTC cutoffs selected from incident timestamp density after data ingestion and before calculating any policy effects; no prospective preregistration.",
+    "block_unit": "UTC_calendar_day",
+    "warmup_end_exclusive": "2024-06-03",
+    "development_end_exclusive": "2024-06-04",
+    "replay_end_exclusive": "2024-06-17",
+    "exclude_partial_final_day": true,
+    "minimum_warmup_incidents": 1000,
+    "minimum_development_incidents": 500,
+    "minimum_replay_days": 13,
+    "minimum_incidents_per_replay_day": 100,
+    "interpretation": "Exploratory simulation on 13 contiguous full UTC days; no long-term or field causal claim."
+  },
+  "feedback_delay_unit": "additional full UTC calendar days; release at period t+1+d",
+  "inference_unit": "UTC calendar day; repeated seeds averaged within day; days are not necessarily independent",
+  "retained_exploratory_comparisons": [
+    {
+      "name": "H1_reviewed_population_gap_priority_minus_random",
+      "first": "priority_naive",
+      "second": "random_naive",
+      "metric": "reviewed_minus_population_tpr"
+    },
+    {
+      "name": "H2_population_recall_audit_minus_priority",
+      "first": "priority_audit_naive",
+      "second": "priority_naive",
+      "metric": "recall_at_evaluation_budget"
+    }
+  ],
+  "source_integrity_expectations": {
+    "dataset_sha256": "3d6c286e1353236b3457a011a20cb9a8cec26a589ab685dab31dad261d47b8c3",
+    "eligible_sampled_incidents_observed_prior_to_policy_run": 59019,
+    "note": "Real GUIDE source hash derived from uploaded ingestion report; stop if source differs. CSV sampling outcome counts are a provenance consistency check."
+  }
+}

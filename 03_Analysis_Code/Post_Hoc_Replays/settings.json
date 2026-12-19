@@ -1,0 +1,9 @@
+{
+  "source_path": "",
+  "max_workers": 12,
+  "seeds": [11,23,47,59,71,83,97,109,127,149],
+  "budget_delay_sensitivity": [[0.04,2],[0.12,2],[0.08,1],[0.08,4]],
+  "review_budgets_note": "One-factor sensitivity, fixed development-selected policy parameters, no evaluation tuning.",
+  "primary_classifier": "SGD_original",
+  "initial_eta_hours": [12,48]
+}

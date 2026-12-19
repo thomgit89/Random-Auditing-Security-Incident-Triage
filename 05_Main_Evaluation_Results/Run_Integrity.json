@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "release_violations": 0,
+  "C5_ranking_invariant": "PASS",
+  "matched_review_identity": "PASS",
+  "adaptive_cap_and_bounds": "PASS",
+  "held_signal_days": 0,
+  "daily_rows": 54600,
+  "observed_arms": 14,
+  "observed_trajectories": 4200,
+  "mode": "evaluation",
+  "synthetic": false,
+  "config_sha256": "cdbc31389b3a39691755711c4f2a8717b52faa9b0059e83e623b0e552e34423c",
+  "expected_daily_rows": 54600
+}

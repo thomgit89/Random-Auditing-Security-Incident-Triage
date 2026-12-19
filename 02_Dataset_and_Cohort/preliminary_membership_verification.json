@@ -1,0 +1,13 @@
+{
+  "archived_keys_missing_from_full": 0,
+  "archived_only_count": 0,
+  "archived_preliminary_evaluation_count": 52394,
+  "archived_sample_count": 59019,
+  "archived_sample_sha256": "6670d9da9d2722296717e6cebc23b1cbd81fc5a58d909cc54296fbfbdfc0469d",
+  "matched_incident_keys": 59019,
+  "matched_label_disagreements": 0,
+  "matched_organization_disagreements": 0,
+  "matched_timestamp_disagreements": 0,
+  "reconstructed_count": 59019,
+  "reconstructed_only_count": 0
+}

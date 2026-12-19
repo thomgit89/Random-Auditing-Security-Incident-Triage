@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite the article and this package."
+title: "Data and code for: Random Auditing for Security Incident Triage Under Delayed Feedback: Learning, Monitoring, and Detection Trade-offs"
+type: software
+authors:
+  - {family-names: Stephan, given-names: Thompson, affiliation: "Gulf Medical University, Ajman, United Arab Emirates"}
+  - {family-names: Agarwal, given-names: Saurabh, affiliation: "Yeungnam University, Gyeongsan, Republic of Korea"}
+  - {family-names: Lin, given-names: Chia-Chen, affiliation: "National Chin-Yi University of Technology, Taichung, Taiwan"}
+version: 1.0.0

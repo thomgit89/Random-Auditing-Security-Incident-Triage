@@ -1,0 +1,822 @@
+manuscript_table,table,row,row_label,column,printed
+19,subgroup,0,short Priority only (0%),0,0.211
+19,subgroup,0,short Priority only (0%),1,0.222
+19,subgroup,0,short Priority only (0%),2,0.624
+19,subgroup,0,short Priority only (0%),3,0.571
+19,subgroup,1,short Fixed 20%,0,0.280
+19,subgroup,1,short Fixed 20%,1,0.204
+19,subgroup,1,short Fixed 20%,2,0.747
+19,subgroup,1,short Fixed 20%,3,0.651
+19,subgroup,2,short Fully random (100%),0,0.311
+19,subgroup,2,short Fully random (100%),1,0.195
+19,subgroup,2,short Fully random (100%),2,0.804
+19,subgroup,2,short Fully random (100%),3,0.698
+19,subgroup,3,short Decay,0,0.298
+19,subgroup,3,short Decay,1,0.195
+19,subgroup,3,short Decay,2,0.770
+19,subgroup,3,short Decay,3,0.669
+19,subgroup,4,short Adaptive,0,0.313
+19,subgroup,4,short Adaptive,1,0.185
+19,subgroup,4,short Adaptive,2,0.783
+19,subgroup,4,short Adaptive,3,0.679
+19,subgroup,5,expanded Priority only (0%),0,0.337
+19,subgroup,5,expanded Priority only (0%),1,0.178
+19,subgroup,5,expanded Priority only (0%),2,0.793
+19,subgroup,5,expanded Priority only (0%),3,0.676
+19,subgroup,6,expanded Fixed 20%,0,0.343
+19,subgroup,6,expanded Fixed 20%,1,0.185
+19,subgroup,6,expanded Fixed 20%,2,0.817
+19,subgroup,6,expanded Fixed 20%,3,0.683
+19,subgroup,7,expanded Fully random (100%),0,0.342
+19,subgroup,7,expanded Fully random (100%),1,0.193
+19,subgroup,7,expanded Fully random (100%),2,0.834
+19,subgroup,7,expanded Fully random (100%),3,0.690
+19,subgroup,8,expanded Decay,0,0.345
+19,subgroup,8,expanded Decay,1,0.197
+19,subgroup,8,expanded Decay,2,0.823
+19,subgroup,8,expanded Decay,3,0.679
+19,subgroup,9,expanded Adaptive,0,0.345
+19,subgroup,9,expanded Adaptive,1,0.196
+19,subgroup,9,expanded Adaptive,2,0.826
+19,subgroup,9,expanded Adaptive,3,0.680
+7,primary,0,Adaptive minus fullyrandom (P1),0,+0.0117
+7,primary,0,Adaptive minus fullyrandom (P1),1,-0.0083
+7,primary,0,Adaptive minus fullyrandom (P1),2,-0.0273
+7,primary,0,Adaptive minus fullyrandom (P1),3,+0.0068
+7,primary,0,Adaptive minus fullyrandom (P1),4,-0.0080
+7,primary,0,Adaptive minus fullyrandom (P1),5,-0.00501
+7,primary,0,Adaptive minus fullyrandom (P1),6,-0.02398
+7,primary,0,Adaptive minus fullyrandom (P1),7,0.01397
+7,primary,1,Adaptive minusdecay (P2),0,+0.0013
+7,primary,1,Adaptive minusdecay (P2),1,-0.0025
+7,primary,1,Adaptive minusdecay (P2),2,+0.0199
+7,primary,1,Adaptive minusdecay (P2),3,+0.0034
+7,primary,1,Adaptive minusdecay (P2),4,+0.0112
+7,primary,1,Adaptive minusdecay (P2),5,+0.00666
+7,primary,1,Adaptive minusdecay (P2),6,-0.00438
+7,primary,1,Adaptive minusdecay (P2),7,0.01771
+8,historytests,0,short Adaptive minus fully random,0,-0.0131
+8,historytests,0,short Adaptive minus fully random,1,-0.0351
+8,historytests,0,short Adaptive minus fully random,2,+0.0088
+8,historytests,0,short Adaptive minus fully random,3,2
+8,historytests,0,short Adaptive minus fully random,4,5
+8,historytests,1,short Adaptive minus decay,0,+0.0123
+8,historytests,1,short Adaptive minus decay,1,-0.0062
+8,historytests,1,short Adaptive minus decay,2,+0.0308
+8,historytests,1,short Adaptive minus decay,3,4
+8,historytests,1,short Adaptive minus decay,4,5
+8,historytests,2,expanded Adaptive minus fully random,0,+0.0031
+8,historytests,2,expanded Adaptive minus fully random,1,-0.0143
+8,historytests,2,expanded Adaptive minus fully random,2,+0.0206
+8,historytests,2,expanded Adaptive minus fully random,3,3
+8,historytests,2,expanded Adaptive minus fully random,4,5
+8,historytests,3,expanded Adaptive minus decay,0,+0.0010
+8,historytests,3,expanded Adaptive minus decay,1,-0.0030
+8,historytests,3,expanded Adaptive minus decay,2,+0.0050
+8,historytests,3,expanded Adaptive minus decay,3,3
+8,historytests,3,expanded Adaptive minus decay,4,5
+9,sensitivity,0,P1,0,-0.0050
+9,sensitivity,0,P1,1,-0.0050
+9,sensitivity,0,P1,2,-0.0092
+9,sensitivity,0,P1,3,+0.0006
+9,sensitivity,0,P1,4,-0.0064
+9,sensitivity,0,P1,5,-0.0031
+9,sensitivity,1,P2,0,+0.0067
+9,sensitivity,1,P2,1,+0.0061
+9,sensitivity,1,P2,2,+0.0034
+9,sensitivity,1,P2,3,+0.0089
+9,sensitivity,1,P2,4,+0.0056
+9,sensitivity,1,P2,5,+0.0077
+S17,monitorstream,0,Fixed 10% 0,0,+0.019
+S17,monitorstream,0,Fixed 10% 0,1,0.072
+S17,monitorstream,0,Fixed 10% 0,2,0.111
+S17,monitorstream,0,Fixed 10% 0,3,0.882
+S17,monitorstream,1,Fixed 10% 1,0,-0.001
+S17,monitorstream,1,Fixed 10% 1,1,0.052
+S17,monitorstream,1,Fixed 10% 1,2,0.089
+S17,monitorstream,1,Fixed 10% 1,3,0.823
+S17,monitorstream,2,Fixed 10% 2,0,+0.009
+S17,monitorstream,2,Fixed 10% 2,1,0.041
+S17,monitorstream,2,Fixed 10% 2,2,0.056
+S17,monitorstream,2,Fixed 10% 2,3,0.786
+S17,monitorstream,3,Fixed 10% 3,0,+0.023
+S17,monitorstream,3,Fixed 10% 3,1,0.088
+S17,monitorstream,3,Fixed 10% 3,2,0.113
+S17,monitorstream,3,Fixed 10% 3,3,0.777
+S17,monitorstream,4,Fixed 10% 4,0,+0.010
+S17,monitorstream,4,Fixed 10% 4,1,0.068
+S17,monitorstream,4,Fixed 10% 4,2,0.085
+S17,monitorstream,4,Fixed 10% 4,3,0.841
+S17,monitorstream,5,Fixed 20% 0,0,-0.006
+S17,monitorstream,5,Fixed 20% 0,1,0.048
+S17,monitorstream,5,Fixed 20% 0,2,0.089
+S17,monitorstream,5,Fixed 20% 0,3,0.900
+S17,monitorstream,6,Fixed 20% 1,0,0.000
+S17,monitorstream,6,Fixed 20% 1,1,0.041
+S17,monitorstream,6,Fixed 20% 1,2,0.086
+S17,monitorstream,6,Fixed 20% 1,3,0.864
+S17,monitorstream,7,Fixed 20% 2,0,+0.008
+S17,monitorstream,7,Fixed 20% 2,1,0.031
+S17,monitorstream,7,Fixed 20% 2,2,0.049
+S17,monitorstream,7,Fixed 20% 2,3,0.877
+S17,monitorstream,8,Fixed 20% 3,0,+0.007
+S17,monitorstream,8,Fixed 20% 3,1,0.055
+S17,monitorstream,8,Fixed 20% 3,2,0.082
+S17,monitorstream,8,Fixed 20% 3,3,0.895
+S17,monitorstream,9,Fixed 20% 4,0,+0.008
+S17,monitorstream,9,Fixed 20% 4,1,0.055
+S17,monitorstream,9,Fixed 20% 4,2,0.069
+S17,monitorstream,9,Fixed 20% 4,3,0.823
+S17,monitorstream,10,Fixed 40% 0,0,+0.003
+S17,monitorstream,10,Fixed 40% 0,1,0.037
+S17,monitorstream,10,Fixed 40% 0,2,0.084
+S17,monitorstream,10,Fixed 40% 0,3,0.905
+S17,monitorstream,11,Fixed 40% 1,0,-0.003
+S17,monitorstream,11,Fixed 40% 1,1,0.031
+S17,monitorstream,11,Fixed 40% 1,2,0.092
+S17,monitorstream,11,Fixed 40% 1,3,0.882
+S17,monitorstream,12,Fixed 40% 2,0,+0.005
+S17,monitorstream,12,Fixed 40% 2,1,0.027
+S17,monitorstream,12,Fixed 40% 2,2,0.046
+S17,monitorstream,12,Fixed 40% 2,3,0.900
+S17,monitorstream,13,Fixed 40% 3,0,0.000
+S17,monitorstream,13,Fixed 40% 3,1,0.046
+S17,monitorstream,13,Fixed 40% 3,2,0.087
+S17,monitorstream,13,Fixed 40% 3,3,0.859
+S17,monitorstream,14,Fixed 40% 4,0,+0.005
+S17,monitorstream,14,Fixed 40% 4,1,0.041
+S17,monitorstream,14,Fixed 40% 4,2,0.071
+S17,monitorstream,14,Fixed 40% 4,3,0.877
+S17,monitorstream,15,Adaptive 0,0,0.000
+S17,monitorstream,15,Adaptive 0,1,0.049
+S17,monitorstream,15,Adaptive 0,2,0.093
+S17,monitorstream,15,Adaptive 0,3,0.882
+S17,monitorstream,16,Adaptive 1,0,-0.002
+S17,monitorstream,16,Adaptive 1,1,0.036
+S17,monitorstream,16,Adaptive 1,2,0.091
+S17,monitorstream,16,Adaptive 1,3,0.877
+S17,monitorstream,17,Adaptive 2,0,-0.003
+S17,monitorstream,17,Adaptive 2,1,0.026
+S17,monitorstream,17,Adaptive 2,2,0.044
+S17,monitorstream,17,Adaptive 2,3,0.850
+S17,monitorstream,18,Adaptive 3,0,-0.004
+S17,monitorstream,18,Adaptive 3,1,0.052
+S17,monitorstream,18,Adaptive 3,2,0.095
+S17,monitorstream,18,Adaptive 3,3,0.859
+S17,monitorstream,19,Adaptive 4,0,+0.002
+S17,monitorstream,19,Adaptive 4,1,0.048
+S17,monitorstream,19,Adaptive 4,2,0.079
+S17,monitorstream,19,Adaptive 4,3,0.873
+10,monitor,0,Fixed 10%,0,+0.684
+10,monitor,0,Fixed 10%,1,+0.012
+10,monitor,0,Fixed 10%,2,+0.023
+10,monitor,0,Fixed 10%,3,0.064
+10,monitor,0,Fixed 10%,4,0.091
+10,monitor,0,Fixed 10%,5,0.822
+10,monitor,0,Fixed 10%,6,0.777
+10,monitor,1,Fixed 20%,0,+0.643
+10,monitor,1,Fixed 20%,1,+0.003
+10,monitor,1,Fixed 20%,2,+0.008
+10,monitor,1,Fixed 20%,3,0.046
+10,monitor,1,Fixed 20%,4,0.075
+10,monitor,1,Fixed 20%,5,0.872
+10,monitor,1,Fixed 20%,6,0.823
+10,monitor,2,Fixed 40%,0,+0.564
+10,monitor,2,Fixed 40%,1,+0.002
+10,monitor,2,Fixed 40%,2,+0.005
+10,monitor,2,Fixed 40%,3,0.037
+10,monitor,2,Fixed 40%,4,0.076
+10,monitor,2,Fixed 40%,5,0.885
+10,monitor,2,Fixed 40%,6,0.859
+10,monitor,3,Adaptive,0,+0.575
+10,monitor,3,Adaptive,1,-0.002
+10,monitor,3,Adaptive,2,-0.004
+10,monitor,3,Adaptive,3,0.042
+10,monitor,3,Adaptive,4,0.080
+10,monitor,3,Adaptive,5,0.868
+10,monitor,3,Adaptive,6,0.850
+12,controls,0,SGD (primary) short C1,0,+0.181
+12,controls,0,SGD (primary) short C1,1,+0.016
+12,controls,0,SGD (primary) short C1,2,+0.345
+12,controls,0,SGD (primary) short C1,3,5
+12,controls,0,SGD (primary) short C1,4,5
+12,controls,1,SGD (primary) short C4,0,+0.355
+12,controls,1,SGD (primary) short C4,1,+0.118
+12,controls,1,SGD (primary) short C4,2,+0.591
+12,controls,1,SGD (primary) short C4,3,5
+12,controls,1,SGD (primary) short C4,4,5
+12,controls,2,SGD (primary) expanded C1,0,+0.028
+12,controls,2,SGD (primary) expanded C1,1,-0.015
+12,controls,2,SGD (primary) expanded C1,2,+0.071
+12,controls,2,SGD (primary) expanded C1,3,5
+12,controls,2,SGD (primary) expanded C1,4,5
+12,controls,3,SGD (primary) expanded C4,0,+0.050
+12,controls,3,SGD (primary) expanded C4,1,-0.018
+12,controls,3,SGD (primary) expanded C4,2,+0.117
+12,controls,3,SGD (primary) expanded C4,3,5
+12,controls,3,SGD (primary) expanded C4,4,5
+12,controls,4,Regularized SGD short C1,0,+0.252
+12,controls,4,Regularized SGD short C1,1,+0.051
+12,controls,4,Regularized SGD short C1,2,+0.454
+12,controls,4,Regularized SGD short C1,3,5
+12,controls,4,Regularized SGD short C1,4,5
+12,controls,5,Regularized SGD short C4,0,+0.253
+12,controls,5,Regularized SGD short C4,1,+0.072
+12,controls,5,Regularized SGD short C4,2,+0.434
+12,controls,5,Regularized SGD short C4,3,5
+12,controls,5,Regularized SGD short C4,4,5
+12,controls,6,Regularized SGD expanded C1,0,+0.022
+12,controls,6,Regularized SGD expanded C1,1,-0.043
+12,controls,6,Regularized SGD expanded C1,2,+0.087
+12,controls,6,Regularized SGD expanded C1,3,4
+12,controls,6,Regularized SGD expanded C1,4,5
+12,controls,7,Regularized SGD expanded C4,0,+0.030
+12,controls,7,Regularized SGD expanded C4,1,-0.008
+12,controls,7,Regularized SGD expanded C4,2,+0.068
+12,controls,7,Regularized SGD expanded C4,3,4
+12,controls,7,Regularized SGD expanded C4,4,5
+12,controls,8,Multinomial NB short C1,0,+0.245
+12,controls,8,Multinomial NB short C1,1,+0.048
+12,controls,8,Multinomial NB short C1,2,+0.441
+12,controls,8,Multinomial NB short C1,3,5
+12,controls,8,Multinomial NB short C1,4,5
+12,controls,9,Multinomial NB short C4,0,+0.367
+12,controls,9,Multinomial NB short C4,1,+0.112
+12,controls,9,Multinomial NB short C4,2,+0.623
+12,controls,9,Multinomial NB short C4,3,5
+12,controls,9,Multinomial NB short C4,4,5
+12,controls,10,Multinomial NB expanded C1,0,+0.021
+12,controls,10,Multinomial NB expanded C1,1,-0.010
+12,controls,10,Multinomial NB expanded C1,2,+0.051
+12,controls,10,Multinomial NB expanded C1,3,5
+12,controls,10,Multinomial NB expanded C1,4,5
+12,controls,11,Multinomial NB expanded C4,0,+0.022
+12,controls,11,Multinomial NB expanded C4,1,+0.006
+12,controls,11,Multinomial NB expanded C4,2,+0.038
+12,controls,11,Multinomial NB expanded C4,3,5
+12,controls,11,Multinomial NB expanded C4,4,5
+13,direct,0,SGD (primary) short,0,+0.174
+13,direct,0,SGD (primary) short,1,+0.069
+13,direct,0,SGD (primary) short,2,+0.279
+13,direct,0,SGD (primary) short,3,+0.085
+13,direct,0,SGD (primary) short,4,+0.041
+13,direct,0,SGD (primary) short,5,+0.129
+13,direct,0,SGD (primary) short,6,+0.170
+13,direct,0,SGD (primary) short,7,+0.096
+13,direct,0,SGD (primary) short,8,+0.244
+13,direct,0,SGD (primary) short,9,-0.037
+13,direct,0,SGD (primary) short,10,-0.313
+13,direct,0,SGD (primary) short,11,+0.240
+13,direct,1,SGD (primary) expanded,0,+0.022
+13,direct,1,SGD (primary) expanded,1,-0.036
+13,direct,1,SGD (primary) expanded,2,+0.080
+13,direct,1,SGD (primary) expanded,3,+0.007
+13,direct,1,SGD (primary) expanded,4,-0.011
+13,direct,1,SGD (primary) expanded,5,+0.026
+13,direct,1,SGD (primary) expanded,6,+0.041
+13,direct,1,SGD (primary) expanded,7,-0.015
+13,direct,1,SGD (primary) expanded,8,+0.097
+13,direct,1,SGD (primary) expanded,9,-0.470
+13,direct,1,SGD (primary) expanded,10,-0.714
+13,direct,1,SGD (primary) expanded,11,-0.226
+13,direct,2,Regularized SGD short,0,+0.001
+13,direct,2,Regularized SGD short,1,-0.086
+13,direct,2,Regularized SGD short,2,+0.087
+13,direct,2,Regularized SGD short,3,0.000
+13,direct,2,Regularized SGD short,4,-0.043
+13,direct,2,Regularized SGD short,5,+0.042
+13,direct,2,Regularized SGD short,6,+0.101
+13,direct,2,Regularized SGD short,7,+0.041
+13,direct,2,Regularized SGD short,8,+0.162
+13,direct,2,Regularized SGD short,9,+0.058
+13,direct,2,Regularized SGD short,10,-0.078
+13,direct,2,Regularized SGD short,11,+0.194
+13,direct,3,Regularized SGD expanded,0,+0.008
+13,direct,3,Regularized SGD expanded,1,-0.080
+13,direct,3,Regularized SGD expanded,2,+0.097
+13,direct,3,Regularized SGD expanded,3,-0.004
+13,direct,3,Regularized SGD expanded,4,-0.041
+13,direct,3,Regularized SGD expanded,5,+0.033
+13,direct,3,Regularized SGD expanded,6,+0.040
+13,direct,3,Regularized SGD expanded,7,-0.020
+13,direct,3,Regularized SGD expanded,8,+0.100
+13,direct,3,Regularized SGD expanded,9,-0.391
+13,direct,3,Regularized SGD expanded,10,-0.582
+13,direct,3,Regularized SGD expanded,11,-0.201
+13,direct,4,Multinomial NB short,0,+0.123
+13,direct,4,Multinomial NB short,1,-0.020
+13,direct,4,Multinomial NB short,2,+0.265
+13,direct,4,Multinomial NB short,3,+0.051
+13,direct,4,Multinomial NB short,4,+0.023
+13,direct,4,Multinomial NB short,5,+0.080
+13,direct,4,Multinomial NB short,6,+0.111
+13,direct,4,Multinomial NB short,7,+0.046
+13,direct,4,Multinomial NB short,8,+0.175
+13,direct,4,Multinomial NB short,9,+0.019
+13,direct,4,Multinomial NB short,10,-0.207
+13,direct,4,Multinomial NB short,11,+0.245
+13,direct,5,Multinomial NB expanded,0,+0.001
+13,direct,5,Multinomial NB expanded,1,-0.025
+13,direct,5,Multinomial NB expanded,2,+0.027
+13,direct,5,Multinomial NB expanded,3,-0.003
+13,direct,5,Multinomial NB expanded,4,-0.022
+13,direct,5,Multinomial NB expanded,5,+0.016
+13,direct,5,Multinomial NB expanded,6,+0.019
+13,direct,5,Multinomial NB expanded,7,+0.001
+13,direct,5,Multinomial NB expanded,8,+0.037
+13,direct,5,Multinomial NB expanded,9,-0.522
+13,direct,5,Multinomial NB expanded,10,-0.760
+13,direct,5,Multinomial NB expanded,11,-0.284
+14,tradeoff,0,Priority only (0%),0,0.000
+14,tradeoff,0,Priority only (0%),1,0.6058
+14,tradeoff,0,Priority only (0%),2,0.2773
+14,tradeoff,0,Priority only (0%),3,0.7022
+14,tradeoff,0,Priority only (0%),4,0.6352
+14,tradeoff,1,Fixed 10%,0,0.100
+14,tradeoff,1,Fixed 10%,1,0.6336
+14,tradeoff,1,Fixed 10%,2,0.2918
+14,tradeoff,1,Fixed 10%,3,0.7498
+14,tradeoff,1,Fixed 10%,4,0.6295
+14,tradeoff,2,Fixed 20%,0,0.200
+14,tradeoff,2,Fixed 20%,1,0.6498
+14,tradeoff,2,Fixed 20%,2,0.3006
+14,tradeoff,2,Fixed 20%,3,0.7689
+14,tradeoff,2,Fixed 20%,4,0.6051
+14,tradeoff,3,Fixed 40%,0,0.400
+14,tradeoff,3,Fixed 40%,1,0.6681
+14,tradeoff,3,Fixed 40%,2,0.3098
+14,tradeoff,3,Fixed 40%,3,0.7888
+14,tradeoff,3,Fixed 40%,4,0.5334
+14,tradeoff,4,Fully random (100%),0,1.000
+14,tradeoff,4,Fully random (100%),1,0.6731
+14,tradeoff,4,Fully random (100%),2,0.3112
+14,tradeoff,4,Fully random (100%),3,0.8039
+14,tradeoff,4,Fully random (100%),4,0.2309
+14,tradeoff,5,Decay,0,0.208
+14,tradeoff,5,Decay,1,0.6615
+14,tradeoff,5,Decay,2,0.3062
+14,tradeoff,5,Decay,3,0.7827
+14,tradeoff,5,Decay,4,0.6183
+14,tradeoff,6,Adaptive,0,0.301
+14,tradeoff,6,Adaptive,1,0.6681
+14,tradeoff,6,Adaptive,2,0.3096
+14,tradeoff,6,Adaptive,3,0.7905
+14,tradeoff,6,Adaptive,4,0.5894
+15,paired,0,Priority only (0%),0,+0.062
+15,paired,0,Priority only (0%),1,+0.000
+15,paired,0,Priority only (0%),2,+0.125
+15,paired,0,Priority only (0%),3,+0.032
+15,paired,0,Priority only (0%),4,+0.006
+15,paired,0,Priority only (0%),5,+0.059
+15,paired,0,Priority only (0%),6,+0.088
+15,paired,0,Priority only (0%),7,+0.034
+15,paired,0,Priority only (0%),8,+0.142
+15,paired,0,Priority only (0%),9,-0.046
+15,paired,0,Priority only (0%),10,-0.120
+15,paired,0,Priority only (0%),11,+0.029
+15,paired,1,Fixed 10%,0,+0.035
+15,paired,1,Fixed 10%,1,-0.002
+15,paired,1,Fixed 10%,2,+0.071
+15,paired,1,Fixed 10%,3,+0.018
+15,paired,1,Fixed 10%,4,+0.005
+15,paired,1,Fixed 10%,5,+0.031
+15,paired,1,Fixed 10%,6,+0.041
+15,paired,1,Fixed 10%,7,+0.013
+15,paired,1,Fixed 10%,8,+0.068
+15,paired,1,Fixed 10%,9,-0.040
+15,paired,1,Fixed 10%,10,-0.075
+15,paired,1,Fixed 10%,11,-0.006
+15,paired,2,Fixed 20%,0,+0.018
+15,paired,2,Fixed 20%,1,-0.007
+15,paired,2,Fixed 20%,2,+0.044
+15,paired,2,Fixed 20%,3,+0.009
+15,paired,2,Fixed 20%,4,+0.000
+15,paired,2,Fixed 20%,5,+0.018
+15,paired,2,Fixed 20%,6,+0.022
+15,paired,2,Fixed 20%,7,+0.005
+15,paired,2,Fixed 20%,8,+0.038
+15,paired,2,Fixed 20%,9,-0.016
+15,paired,2,Fixed 20%,10,-0.036
+15,paired,2,Fixed 20%,11,+0.005
+15,paired,3,Fixed 40%,0,0.000
+15,paired,3,Fixed 40%,1,-0.010
+15,paired,3,Fixed 40%,2,+0.010
+15,paired,3,Fixed 40%,3,0.000
+15,paired,3,Fixed 40%,4,-0.004
+15,paired,3,Fixed 40%,5,+0.004
+15,paired,3,Fixed 40%,6,+0.002
+15,paired,3,Fixed 40%,7,-0.002
+15,paired,3,Fixed 40%,8,+0.005
+15,paired,3,Fixed 40%,9,+0.056
+15,paired,3,Fixed 40%,10,+0.001
+15,paired,3,Fixed 40%,11,+0.111
+15,paired,4,Fully random (100%),0,-0.005
+15,paired,4,Fully random (100%),1,-0.024
+15,paired,4,Fully random (100%),2,+0.014
+15,paired,4,Fully random (100%),3,-0.002
+15,paired,4,Fully random (100%),4,-0.009
+15,paired,4,Fully random (100%),5,+0.006
+15,paired,4,Fully random (100%),6,-0.013
+15,paired,4,Fully random (100%),7,-0.019
+15,paired,4,Fully random (100%),8,-0.008
+15,paired,4,Fully random (100%),9,+0.359
+15,paired,4,Fully random (100%),10,+0.192
+15,paired,4,Fully random (100%),11,+0.525
+15,paired,5,Decay,0,+0.007
+15,paired,5,Decay,1,-0.004
+15,paired,5,Decay,2,+0.018
+15,paired,5,Decay,3,+0.003
+15,paired,5,Decay,4,-0.001
+15,paired,5,Decay,5,+0.008
+15,paired,5,Decay,6,+0.008
+15,paired,5,Decay,7,+0.002
+15,paired,5,Decay,8,+0.014
+15,paired,5,Decay,9,-0.029
+15,paired,5,Decay,10,-0.059
+15,paired,5,Decay,11,+0.001
+16,secondaryfrontier,0,Regularized SGD Priority only (0%),0,0.5557
+16,secondaryfrontier,0,Regularized SGD Priority only (0%),1,0.5794
+16,secondaryfrontier,0,Regularized SGD Priority only (0%),2,0.6784
+16,secondaryfrontier,1,Regularized SGD Fixed 20% audit,0,0.5652
+16,secondaryfrontier,1,Regularized SGD Fixed 20% audit,1,0.5327
+16,secondaryfrontier,1,Regularized SGD Fixed 20% audit,2,0.7019
+16,secondaryfrontier,2,Regularized SGD Fully random (100%),0,0.5474
+16,secondaryfrontier,2,Regularized SGD Fully random (100%),1,0.2309
+16,secondaryfrontier,2,Regularized SGD Fully random (100%),2,0.7468
+16,secondaryfrontier,3,Regularized SGD Decay,0,0.5660
+16,secondaryfrontier,3,Regularized SGD Decay,1,0.5327
+16,secondaryfrontier,3,Regularized SGD Decay,2,0.7131
+16,secondaryfrontier,4,Regularized SGD Adaptive,0,0.5612
+16,secondaryfrontier,4,Regularized SGD Adaptive,1,0.4909
+16,secondaryfrontier,4,Regularized SGD Adaptive,2,0.7222
+16,secondaryfrontier,5,Multinomial NB Priority only (0%),0,0.6383
+16,secondaryfrontier,5,Multinomial NB Priority only (0%),1,0.6710
+16,secondaryfrontier,5,Multinomial NB Priority only (0%),2,0.7225
+16,secondaryfrontier,6,Multinomial NB Fixed 20% audit,0,0.6795
+16,secondaryfrontier,6,Multinomial NB Fixed 20% audit,1,0.6351
+16,secondaryfrontier,6,Multinomial NB Fixed 20% audit,2,0.7630
+16,secondaryfrontier,7,Multinomial NB Fully random (100%),0,0.6671
+16,secondaryfrontier,7,Multinomial NB Fully random (100%),1,0.2309
+16,secondaryfrontier,7,Multinomial NB Fully random (100%),2,0.7811
+16,secondaryfrontier,8,Multinomial NB Decay,0,0.6821
+16,secondaryfrontier,8,Multinomial NB Decay,1,0.6359
+16,secondaryfrontier,8,Multinomial NB Decay,2,0.7675
+16,secondaryfrontier,9,Multinomial NB Adaptive,0,0.6856
+16,secondaryfrontier,9,Multinomial NB Adaptive,1,0.6062
+16,secondaryfrontier,9,Multinomial NB Adaptive,2,0.7733
+17,drift,0,0 short,0,+0.069
+17,drift,1,0 expanded,0,+0.064
+17,drift,2,1 short,0,-0.027
+17,drift,3,1 expanded,0,+0.034
+17,drift,4,2 short,0,-0.143
+17,drift,5,2 expanded,0,-0.114
+17,drift,6,3 short,0,-0.098
+17,drift,7,3 expanded,0,+0.019
+17,drift,8,4 short,0,-0.133
+17,drift,9,4 expanded,0,-0.040
+18,earlylate,0,Adaptive minus decay early All,0,5
+18,earlylate,0,Adaptive minus decay early All,1,-0.0005
+18,earlylate,0,Adaptive minus decay early All,2,-0.0061
+18,earlylate,0,Adaptive minus decay early All,3,+0.0051
+18,earlylate,0,Adaptive minus decay early All,4,+0.0029
+18,earlylate,0,Adaptive minus decay early All,5,-0.0007
+18,earlylate,0,Adaptive minus decay early All,6,+0.0065
+18,earlylate,1,Adaptive minus decay early Drift,0,3
+18,earlylate,1,Adaptive minus decay early Drift,1,+0.0047
+18,earlylate,1,Adaptive minus decay early Drift,2,-0.0141
+18,earlylate,1,Adaptive minus decay early Drift,3,+0.0234
+18,earlylate,1,Adaptive minus decay early Drift,4,+0.0066
+18,earlylate,1,Adaptive minus decay early Drift,5,-0.0138
+18,earlylate,1,Adaptive minus decay early Drift,6,+0.0270
+18,earlylate,2,Adaptive minus decay late All,0,5
+18,earlylate,2,Adaptive minus decay late All,1,+0.0128
+18,earlylate,2,Adaptive minus decay late All,2,-0.0062
+18,earlylate,2,Adaptive minus decay late All,3,+0.0318
+18,earlylate,2,Adaptive minus decay late All,4,+0.0120
+18,earlylate,2,Adaptive minus decay late All,5,+0.0023
+18,earlylate,2,Adaptive minus decay late All,6,+0.0216
+18,earlylate,3,Adaptive minus decay late Drift,0,3
+18,earlylate,3,Adaptive minus decay late Drift,1,+0.0201
+18,earlylate,3,Adaptive minus decay late Drift,2,-0.0199
+18,earlylate,3,Adaptive minus decay late Drift,3,+0.0601
+18,earlylate,3,Adaptive minus decay late Drift,4,+0.0223
+18,earlylate,3,Adaptive minus decay late Drift,5,+0.0055
+18,earlylate,3,Adaptive minus decay late Drift,6,+0.0391
+18,earlylate,4,Adaptive minus fully random early All,0,5
+18,earlylate,4,Adaptive minus fully random early All,1,+0.0064
+18,earlylate,4,Adaptive minus fully random early All,2,-0.0200
+18,earlylate,4,Adaptive minus fully random early All,3,+0.0328
+18,earlylate,4,Adaptive minus fully random early All,4,-0.0094
+18,earlylate,4,Adaptive minus fully random early All,5,-0.0157
+18,earlylate,4,Adaptive minus fully random early All,6,-0.0032
+18,earlylate,5,Adaptive minus fully random early Drift,0,3
+18,earlylate,5,Adaptive minus fully random early Drift,1,-0.0019
+18,earlylate,5,Adaptive minus fully random early Drift,2,-0.0372
+18,earlylate,5,Adaptive minus fully random early Drift,3,+0.0335
+18,earlylate,5,Adaptive minus fully random early Drift,4,-0.0182
+18,earlylate,5,Adaptive minus fully random early Drift,5,-0.0469
+18,earlylate,5,Adaptive minus fully random early Drift,6,+0.0106
+18,earlylate,6,Adaptive minus fully random late All,0,5
+18,earlylate,6,Adaptive minus fully random late All,1,-0.0148
+18,earlylate,6,Adaptive minus fully random late All,2,-0.0340
+18,earlylate,6,Adaptive minus fully random late All,3,+0.0044
+18,earlylate,6,Adaptive minus fully random late All,4,-0.0168
+18,earlylate,6,Adaptive minus fully random late All,5,-0.0263
+18,earlylate,6,Adaptive minus fully random late All,6,-0.0074
+18,earlylate,7,Adaptive minus fully random late Drift,0,3
+18,earlylate,7,Adaptive minus fully random late Drift,1,-0.0202
+18,earlylate,7,Adaptive minus fully random late Drift,2,-0.0673
+18,earlylate,7,Adaptive minus fully random late Drift,3,+0.0269
+18,earlylate,7,Adaptive minus fully random late Drift,4,-0.0169
+18,earlylate,7,Adaptive minus fully random late Drift,5,-0.0347
+18,earlylate,7,Adaptive minus fully random late Drift,6,+0.0010
+20,const,0,NR10%,0,+0.017
+20,const,0,NR10%,1,-0.010
+20,const,0,NR10%,2,+0.044
+20,const,0,NR10%,3,+0.001
+20,const,0,NR10%,4,-0.009
+20,const,0,NR10%,5,+0.012
+20,const,1,Raw recal10%,0,+0.008
+20,const,1,Raw recal10%,1,-0.003
+20,const,1,Raw recal10%,2,+0.019
+20,const,1,Raw recal10%,3,+0.001
+20,const,1,Raw recal10%,4,-0.003
+20,const,1,Raw recal10%,5,+0.004
+20,const,2,AUROC,0,+0.018
+20,const,2,AUROC,1,-0.002
+20,const,2,AUROC,2,+0.039
+20,const,2,AUROC,3,+0.005
+20,const,2,AUROC,4,-0.003
+20,const,2,AUROC,5,+0.013
+20,const,3,Average precision,0,+0.015
+20,const,3,Average precision,1,+0.002
+20,const,3,Average precision,2,+0.028
+20,const,3,Average precision,3,+0.004
+20,const,3,Average precision,4,-0.005
+20,const,3,Average precision,5,+0.014
+20,const,4,Detection yield,0,+0.009
+20,const,4,Detection yield,1,-0.006
+20,const,4,Detection yield,2,+0.025
+20,const,4,Detection yield,3,+0.012
+20,const,4,Detection yield,4,-0.034
+20,const,4,Detection yield,5,+0.059
+11,interval,0,Fixed 10%,0,0.828
+11,interval,0,Fixed 10%,1,0.795
+11,interval,0,Fixed 10%,2,0.868
+11,interval,0,Fixed 10%,3,0.235
+11,interval,0,Fixed 10%,4,0.996
+11,interval,0,Fixed 10%,5,0.991
+11,interval,0,Fixed 10%,6,1.000
+11,interval,0,Fixed 10%,7,0.438
+11,interval,1,Fixed 20%,0,0.869
+11,interval,1,Fixed 20%,1,0.850
+11,interval,1,Fixed 20%,2,0.895
+11,interval,1,Fixed 20%,3,0.181
+11,interval,1,Fixed 20%,4,0.997
+11,interval,1,Fixed 20%,5,0.986
+11,interval,1,Fixed 20%,6,1.000
+11,interval,1,Fixed 20%,7,0.322
+11,interval,2,Fixed 40%,0,0.893
+11,interval,2,Fixed 40%,1,0.836
+11,interval,2,Fixed 40%,2,0.927
+11,interval,2,Fixed 40%,3,0.145
+11,interval,2,Fixed 40%,4,0.997
+11,interval,2,Fixed 40%,5,0.995
+11,interval,2,Fixed 40%,6,1.000
+11,interval,2,Fixed 40%,7,0.248
+11,interval,3,Adaptive,0,0.857
+11,interval,3,Adaptive,1,0.827
+11,interval,3,Adaptive,2,0.882
+11,interval,3,Adaptive,3,0.170
+11,interval,3,Adaptive,4,0.996
+11,interval,3,Adaptive,5,0.991
+11,interval,3,Adaptive,6,1.000
+11,interval,3,Adaptive,7,0.292
+S7,rawstream,0,Priority only (0%),0,0.3494
+S7,rawstream,0,Priority only (0%),1,0.3078
+S7,rawstream,0,Priority only (0%),2,0.1668
+S7,rawstream,0,Priority only (0%),3,0.2768
+S7,rawstream,0,Priority only (0%),4,0.2855
+S7,rawstream,1,Fixed 10%,0,0.3510
+S7,rawstream,1,Fixed 10%,1,0.3128
+S7,rawstream,1,Fixed 10%,2,0.1825
+S7,rawstream,1,Fixed 10%,3,0.3017
+S7,rawstream,1,Fixed 10%,4,0.3111
+S7,rawstream,2,Fixed 20%,0,0.3557
+S7,rawstream,2,Fixed 20%,1,0.3182
+S7,rawstream,2,Fixed 20%,2,0.1913
+S7,rawstream,2,Fixed 20%,3,0.3182
+S7,rawstream,2,Fixed 20%,4,0.3193
+S7,rawstream,3,Fixed 40%,0,0.3617
+S7,rawstream,3,Fixed 40%,1,0.3215
+S7,rawstream,3,Fixed 40%,2,0.2025
+S7,rawstream,3,Fixed 40%,3,0.3274
+S7,rawstream,3,Fixed 40%,4,0.3361
+S7,rawstream,4,Fully random (100%),0,0.3533
+S7,rawstream,4,Fully random (100%),1,0.3220
+S7,rawstream,4,Fully random (100%),2,0.2138
+S7,rawstream,4,Fully random (100%),3,0.3245
+S7,rawstream,4,Fully random (100%),4,0.3423
+S7,rawstream,5,Decay,0,0.3565
+S7,rawstream,5,Decay,1,0.3205
+S7,rawstream,5,Decay,2,0.2004
+S7,rawstream,5,Decay,3,0.3269
+S7,rawstream,5,Decay,4,0.3267
+S7,rawstream,6,Adaptive,0,0.3575
+S7,rawstream,6,Adaptive,1,0.3197
+S7,rawstream,6,Adaptive,2,0.2061
+S7,rawstream,6,Adaptive,3,0.3294
+S7,rawstream,6,Adaptive,4,0.3356
+S9,june13,0,Priority only (0%),0,0.6058
+S9,june13,0,Priority only (0%),1,0.6052
+S9,june13,0,Priority only (0%),2,0.7022
+S9,june13,0,Priority only (0%),3,0.7018
+S9,june13,0,Priority only (0%),4,0.6352
+S9,june13,0,Priority only (0%),5,0.6365
+S9,june13,1,Fixed 10%,0,0.6336
+S9,june13,1,Fixed 10%,1,0.6326
+S9,june13,1,Fixed 10%,2,0.7498
+S9,june13,1,Fixed 10%,3,0.7487
+S9,june13,1,Fixed 10%,4,0.6295
+S9,june13,1,Fixed 10%,5,0.6305
+S9,june13,2,Fixed 20%,0,0.6498
+S9,june13,2,Fixed 20%,1,0.6481
+S9,june13,2,Fixed 20%,2,0.7689
+S9,june13,2,Fixed 20%,3,0.7677
+S9,june13,2,Fixed 20%,4,0.6051
+S9,june13,2,Fixed 20%,5,0.6057
+S9,june13,3,Fixed 40%,0,0.6681
+S9,june13,3,Fixed 40%,1,0.6658
+S9,june13,3,Fixed 40%,2,0.7888
+S9,june13,3,Fixed 40%,3,0.7876
+S9,june13,3,Fixed 40%,4,0.5334
+S9,june13,3,Fixed 40%,5,0.5341
+S9,june13,4,Fully random (100%),0,0.6731
+S9,june13,4,Fully random (100%),1,0.6708
+S9,june13,4,Fully random (100%),2,0.8039
+S9,june13,4,Fully random (100%),3,0.8028
+S9,june13,4,Fully random (100%),4,0.2309
+S9,june13,4,Fully random (100%),5,0.2316
+S9,june13,5,Decay,0,0.6615
+S9,june13,5,Decay,1,0.6597
+S9,june13,5,Decay,2,0.7827
+S9,june13,5,Decay,3,0.7816
+S9,june13,5,Decay,4,0.6183
+S9,june13,5,Decay,5,0.6189
+S9,june13,6,Adaptive,0,0.6681
+S9,june13,6,Adaptive,1,0.6658
+S9,june13,6,Adaptive,2,0.7905
+S9,june13,6,Adaptive,3,0.7893
+S9,june13,6,Adaptive,4,0.5894
+S9,june13,6,Adaptive,5,0.5898
+S10,june13b,0,SGD (primary) short,0,+0.1806
+S10,june13b,0,SGD (primary) short,1,+0.1802
+S10,june13b,0,SGD (primary) short,2,+0.3546
+S10,june13b,0,SGD (primary) short,3,+0.3509
+S10,june13b,1,SGD (primary) expanded,0,+0.0279
+S10,june13b,1,SGD (primary) expanded,1,+0.0245
+S10,june13b,1,SGD (primary) expanded,2,+0.0497
+S10,june13b,1,SGD (primary) expanded,3,+0.0462
+S10,june13b,2,Regularized SGD short,0,+0.2524
+S10,june13b,2,Regularized SGD short,1,+0.2513
+S10,june13b,2,Regularized SGD short,2,+0.2529
+S10,june13b,2,Regularized SGD short,3,+0.2515
+S10,june13b,3,Regularized SGD expanded,0,+0.0217
+S10,june13b,3,Regularized SGD expanded,1,+0.0194
+S10,june13b,3,Regularized SGD expanded,2,+0.0299
+S10,june13b,3,Regularized SGD expanded,3,+0.0299
+S10,june13b,4,Multinomial NB short,0,+0.2446
+S10,june13b,4,Multinomial NB short,1,+0.2433
+S10,june13b,4,Multinomial NB short,2,+0.3671
+S10,june13b,4,Multinomial NB short,3,+0.3658
+S10,june13b,5,Multinomial NB expanded,0,+0.0207
+S10,june13b,5,Multinomial NB expanded,1,+0.0188
+S10,june13b,5,Multinomial NB expanded,2,+0.0218
+S10,june13b,5,Multinomial NB expanded,3,+0.0220
+S8,regret,0,Regret vs. fully random,0,-0.0117
+S8,regret,0,Regret vs. fully random,1,+0.0083
+S8,regret,0,Regret vs. fully random,2,+0.0273
+S8,regret,0,Regret vs. fully random,3,-0.0068
+S8,regret,0,Regret vs. fully random,4,+0.0080
+S8,regret,1,Regret vs. hindsight best,0,+0.0080
+S8,regret,1,Regret vs. hindsight best,1,+0.0083
+S8,regret,1,Regret vs. hindsight best,2,+0.0273
+S8,regret,1,Regret vs. hindsight best,3,-0.0034
+S8,regret,1,Regret vs. hindsight best,4,+0.0080
+S8,regret,2,Cumulative loss vs. fully random,0,-0.152
+S8,regret,2,Cumulative loss vs. fully random,1,+0.108
+S8,regret,2,Cumulative loss vs. fully random,2,+0.355
+S8,regret,2,Cumulative loss vs. fully random,3,-0.089
+S8,regret,2,Cumulative loss vs. fully random,4,+0.103
+S8,regret,3,Cumulative loss vs. hindsight best,0,+0.104
+S8,regret,3,Cumulative loss vs. hindsight best,1,+0.108
+S8,regret,3,Cumulative loss vs. hindsight best,2,+0.355
+S8,regret,3,Cumulative loss vs. hindsight best,3,-0.044
+S8,regret,3,Cumulative loss vs. hindsight best,4,+0.103
+S26,half,0,Priority only (0%),0,0.000
+S26,half,0,Priority only (0%),1,-0.006
+S26,half,0,Priority only (0%),2,+0.005
+S26,half,0,Priority only (0%),3,-0.001
+S26,half,0,Priority only (0%),4,-0.004
+S26,half,0,Priority only (0%),5,+0.002
+S26,half,0,Priority only (0%),6,-0.002
+S26,half,0,Priority only (0%),7,-0.021
+S26,half,0,Priority only (0%),8,+0.017
+S26,half,0,Priority only (0%),9,-0.001
+S26,half,0,Priority only (0%),10,-0.004
+S26,half,0,Priority only (0%),11,+0.002
+S26,half,1,Fixed 20%,0,+0.003
+S26,half,1,Fixed 20%,1,-0.009
+S26,half,1,Fixed 20%,2,+0.014
+S26,half,1,Fixed 20%,3,0.000
+S26,half,1,Fixed 20%,4,-0.004
+S26,half,1,Fixed 20%,5,+0.004
+S26,half,1,Fixed 20%,6,+0.002
+S26,half,1,Fixed 20%,7,-0.010
+S26,half,1,Fixed 20%,8,+0.014
+S26,half,1,Fixed 20%,9,+0.001
+S26,half,1,Fixed 20%,10,-0.005
+S26,half,1,Fixed 20%,11,+0.006
+S26,half,2,Fixed 40%,0,0.000
+S26,half,2,Fixed 40%,1,-0.006
+S26,half,2,Fixed 40%,2,+0.006
+S26,half,2,Fixed 40%,3,0.000
+S26,half,2,Fixed 40%,4,-0.004
+S26,half,2,Fixed 40%,5,+0.004
+S26,half,2,Fixed 40%,6,0.000
+S26,half,2,Fixed 40%,7,-0.008
+S26,half,2,Fixed 40%,8,+0.009
+S26,half,2,Fixed 40%,9,+0.001
+S26,half,2,Fixed 40%,10,-0.001
+S26,half,2,Fixed 40%,11,+0.003
+S26,half,3,Fully random (100%),0,+0.001
+S26,half,3,Fully random (100%),1,-0.005
+S26,half,3,Fully random (100%),2,+0.007
+S26,half,3,Fully random (100%),3,+0.001
+S26,half,3,Fully random (100%),4,-0.002
+S26,half,3,Fully random (100%),5,+0.005
+S26,half,3,Fully random (100%),6,+0.001
+S26,half,3,Fully random (100%),7,-0.003
+S26,half,3,Fully random (100%),8,+0.004
+S26,half,3,Fully random (100%),9,0.000
+S26,half,3,Fully random (100%),10,+0.000
+S26,half,3,Fully random (100%),11,+0.000
+S26,half,4,Decay,0,-0.002
+S26,half,4,Decay,1,-0.013
+S26,half,4,Decay,2,+0.010
+S26,half,4,Decay,3,-0.002
+S26,half,4,Decay,4,-0.010
+S26,half,4,Decay,5,+0.006
+S26,half,4,Decay,6,-0.001
+S26,half,4,Decay,7,-0.008
+S26,half,4,Decay,8,+0.006
+S26,half,4,Decay,9,-0.005
+S26,half,4,Decay,10,-0.015
+S26,half,4,Decay,11,+0.004
+S26,half,5,Adaptive,0,-0.001
+S26,half,5,Adaptive,1,-0.009
+S26,half,5,Adaptive,2,+0.007
+S26,half,5,Adaptive,3,-0.001
+S26,half,5,Adaptive,4,-0.007
+S26,half,5,Adaptive,5,+0.004
+S26,half,5,Adaptive,6,0.000
+S26,half,5,Adaptive,7,-0.007
+S26,half,5,Adaptive,8,+0.006
+S26,half,5,Adaptive,9,-0.003
+S26,half,5,Adaptive,10,-0.011
+S26,half,5,Adaptive,11,+0.005
+S20,agreement,0,Priority only (0%),0,0
+S20,agreement,0,Priority only (0%),1,0
+S20,agreement,0,Priority only (0%),2,0.0010
+S20,agreement,0,Priority only (0%),3,0.036
+S20,agreement,0,Priority only (0%),4,0
+S20,agreement,1,Fixed 10%,0,18
+S20,agreement,1,Fixed 10%,1,2
+S20,agreement,1,Fixed 10%,2,0.0058
+S20,agreement,1,Fixed 10%,3,0.354
+S20,agreement,1,Fixed 10%,4,0.0245
+S20,agreement,2,Fixed 20%,0,23
+S20,agreement,2,Fixed 20%,1,3
+S20,agreement,2,Fixed 20%,2,0.0063
+S20,agreement,2,Fixed 20%,3,0.187
+S20,agreement,2,Fixed 20%,4,0.0264
+S20,agreement,3,Fixed 40%,0,32
+S20,agreement,3,Fixed 40%,1,3
+S20,agreement,3,Fixed 40%,2,0.0061
+S20,agreement,3,Fixed 40%,3,0.196
+S20,agreement,3,Fixed 40%,4,0.0243
+S20,agreement,4,Fully random (100%),0,0
+S20,agreement,4,Fully random (100%),1,0
+S20,agreement,4,Fully random (100%),2,<0.0001
+S20,agreement,4,Fully random (100%),3,0.002
+S20,agreement,4,Fully random (100%),4,0.0224
+S20,agreement,5,Decay,0,31
+S20,agreement,5,Decay,1,4
+S20,agreement,5,Decay,2,0.0067
+S20,agreement,5,Decay,3,0.215
+S20,agreement,5,Decay,4,0.0267
+S20,agreement,6,Adaptive,0,35
+S20,agreement,6,Adaptive,1,3
+S20,agreement,6,Adaptive,2,0.0066
+S20,agreement,6,Adaptive,3,0.205
+S20,agreement,6,Adaptive,4,0.0239
